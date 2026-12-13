@@ -1,0 +1,473 @@
+{
+  "scheme": "Hybrid calibrated Top 5 + Qwen3-Reranker-0.6B + small-cluster complete linkage",
+  "questions": 50000,
+  "pair_population": 26344,
+  "seed": 61206,
+  "sample_size": 30,
+  "sampled_clusters": 26,
+  "method": "Uniform sample without replacement over unordered pairs in final clusters.",
+  "review": "One model reviewer used titles and bodies. Similar concrete tasks with the same core solution count as duplicates.",
+  "counts": {
+    "duplicate": 18,
+    "distinct": 12,
+    "uncertain": 0
+  },
+  "precision": 0.6,
+  "false_merge_rate": 0.4,
+  "precision_wilson_95": [
+    0.42320360253322475,
+    0.7540937188319815
+  ],
+  "results": [
+    {
+      "sample_id": "S01",
+      "question_ids": [
+        25286373,
+        49480562
+      ],
+      "cluster_id": 25286373,
+      "cluster_size": 2,
+      "titles": [
+        "SQL query value not passed to PHP object",
+        "PHP mysql select returning null values inside response object"
+      ],
+      "label": "duplicate",
+      "reason": "两题都把 mysqli 的查询结果对象当成数据，实际需要先从结果中取行。"
+    },
+    {
+      "sample_id": "S02",
+      "question_ids": [
+        20631982,
+        42643542
+      ],
+      "cluster_id": 354002,
+      "cluster_size": 4,
+      "titles": [
+        "MySQL: Select non matching rows in a join",
+        "Query to exclude rows whose ID is listed in another table"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要选出在另一张表的匹配集合中不存在的主表行，可用反连接。"
+    },
+    {
+      "sample_id": "S03",
+      "question_ids": [
+        9324104,
+        34472614
+      ],
+      "cluster_id": 9324104,
+      "cluster_size": 3,
+      "titles": [
+        "value not getting inserted in table",
+        "How to insert SESSION_id on table"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要在 PHP 中正确取出会话里的用户 ID，再把它作为字段值写进数据库。"
+    },
+    {
+      "sample_id": "S04",
+      "question_ids": [
+        14849303,
+        47735355
+      ],
+      "cluster_id": 14849303,
+      "cluster_size": 2,
+      "titles": [
+        "String datetime insert into mysql database with codeigniter",
+        "Convert MIkrotik Datetime to Mysql Date Time"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要在 PHP 中把输入格式的日期字符串转换成 MySQL 能写入的日期时间格式。"
+    },
+    {
+      "sample_id": "S05",
+      "question_ids": [
+        13120659,
+        13981347
+      ],
+      "cluster_id": 4930565,
+      "cluster_size": 20,
+      "titles": [
+        "Syntax error inserting contents into table",
+        "What's wrong with my mysql code?"
+      ],
+      "label": "distinct",
+      "reason": "一题的 SQL 把字符串变量直接拼入 VALUES，另一题的 INSERT 少了结束括号。"
+    },
+    {
+      "sample_id": "S06",
+      "question_ids": [
+        6301775,
+        27257650
+      ],
+      "cluster_id": 6301775,
+      "cluster_size": 2,
+      "titles": [
+        "Creating a suitable database setup for a scheduler",
+        "Using databases and tables (MySQL)"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在设计一个数据库中用户和多条活动记录的关联结构。"
+    },
+    {
+      "sample_id": "S07",
+      "question_ids": [
+        29564600,
+        58454293
+      ],
+      "cluster_id": 3451688,
+      "cluster_size": 5,
+      "titles": [
+        "How to find average on a timestamp column",
+        "AVG Time with miliseconds in MySql"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要对一天内的时间值求平均，可先换算成统一的数值单位再转回时间。"
+    },
+    {
+      "sample_id": "S08",
+      "question_ids": [
+        55009490,
+        56200066
+      ],
+      "cluster_id": 32863408,
+      "cluster_size": 4,
+      "titles": [
+        "PHP page is running succesfully but the MySql query is not running",
+        "UPDATE statement not working when executed"
+      ],
+      "label": "distinct",
+      "reason": "一题处理多字段编辑表单和 AJAX 参数，另一题明确能生成正确 SQL，但数据库连接在 PHP 函数体内不可用。"
+    },
+    {
+      "sample_id": "S09",
+      "question_ids": [
+        12803820,
+        13908920
+      ],
+      "cluster_id": 12803820,
+      "cluster_size": 3,
+      "titles": [
+        "displaying data from MYSQL database into textview in android",
+        "get data from database and display it on android application"
+      ],
+      "label": "distinct",
+      "reason": "一题在排查 Android 界面的数据展示，另一题调用的 PHP 服务地址返回 HTTP 404。"
+    },
+    {
+      "sample_id": "S10",
+      "question_ids": [
+        19829355,
+        20823367
+      ],
+      "cluster_id": 633762,
+      "cluster_size": 37,
+      "titles": [
+        "PHP to MySQL UTF-8 conversion",
+        "Webpage outputting question marks in place of unicode characters, despite character sets and collation being correct?"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在排查 PHP 与 MySQL 传输 Unicode 字符时变成问号，需要核对连接字符集。"
+    },
+    {
+      "sample_id": "S11",
+      "question_ids": [
+        8540850,
+        62150763
+      ],
+      "cluster_id": 3315667,
+      "cluster_size": 33,
+      "titles": [
+        "Issue inserting data into a database",
+        "submit button is not working. i have a mysql database and i am trying to make a php form"
+      ],
+      "label": "distinct",
+      "reason": "一题构造了 INSERT 字符串却没执行，另一题的 HTML 表单把本机文件路径当成了提交 URL。"
+    },
+    {
+      "sample_id": "S12",
+      "question_ids": [
+        26628814,
+        27314729
+      ],
+      "cluster_id": 8748730,
+      "cluster_size": 14,
+      "titles": [
+        "MySql Full Index search not working",
+        "Fulltext search not working properly"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在排查 MySQL 全文索引查询漏掉预期匹配，需要检查 MATCH 的索引和分词匹配条件。"
+    },
+    {
+      "sample_id": "S13",
+      "question_ids": [
+        15889775,
+        16377932
+      ],
+      "cluster_id": 15889775,
+      "cluster_size": 2,
+      "titles": [
+        "mysql multiple unique keys with on duplicate key reference",
+        "MySQL behavior of ON DUPLICATE KEY UPDATE for multiple UNIQUE fields"
+      ],
+      "label": "duplicate",
+      "reason": "两题都问表中有多个唯一键时，ON DUPLICATE KEY UPDATE 由哪个键冲突触发。"
+    },
+    {
+      "sample_id": "S14",
+      "question_ids": [
+        8207043,
+        16027395
+      ],
+      "cluster_id": 633762,
+      "cluster_size": 37,
+      "titles": [
+        "MySQL encoding issue with Turkish characters",
+        "Decoding HTML Entities when putting them into a MySQL database"
+      ],
+      "label": "distinct",
+      "reason": "一题的土耳其字符在连接传输时乱码，另一题保存的是 HTML 实体字符串，涉及实体解码。"
+    },
+    {
+      "sample_id": "S15",
+      "question_ids": [
+        26878720,
+        37127177
+      ],
+      "cluster_id": 3315667,
+      "cluster_size": 33,
+      "titles": [
+        "Form wont submit data to MySQL Database",
+        "My php code is not inputting data to mySQL and giving me no feedback"
+      ],
+      "label": "distinct",
+      "reason": "一题在处理外部联系表单的请求与入库，另一题的脚本在员工录入表单内分支时返回空白页。"
+    },
+    {
+      "sample_id": "S16",
+      "question_ids": [
+        26239083,
+        38786800
+      ],
+      "cluster_id": 26239083,
+      "cluster_size": 3,
+      "titles": [
+        "mysql: keep auto-increment counter after server restart - inconsistent envers audit tables",
+        "prevent MYSQL from resetting Auto increment values on Server restart"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要保留 InnoDB 的自增序号，避免重启后按最大现有 ID 重算。"
+    },
+    {
+      "sample_id": "S17",
+      "question_ids": [
+        47258381,
+        60331829
+      ],
+      "cluster_id": 8634544,
+      "cluster_size": 3,
+      "titles": [
+        "mysql cmdline client to return error to shell script",
+        "How to capture MySQL syntax error in Bash, $? doesn't work on me"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要在 Bash 中根据 mysql 客户端的退出状态捕获 SQL 错误。"
+    },
+    {
+      "sample_id": "S18",
+      "question_ids": [
+        32737478,
+        64708230
+      ],
+      "cluster_id": 32737478,
+      "cluster_size": 7,
+      "titles": [
+        "How should I tackle --secure-file-priv in MySQL?",
+        "Mysql erro running with the --secure-file-priv option. How to enable enable export operations?"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在排查 secure_file_priv 阻止数据库的文件操作，读取和写出受同一服务器配置控制。"
+    },
+    {
+      "sample_id": "S19",
+      "question_ids": [
+        18249596,
+        38911681
+      ],
+      "cluster_id": 18249596,
+      "cluster_size": 3,
+      "titles": [
+        "checking if a date falls in given date range using mysql query",
+        "Checking two dates between dates"
+      ],
+      "label": "distinct",
+      "reason": "一题要判定单个日期是否落在各条码的有效期内，另一题要对新申请区间的每一天标出是否与既有休假重叠。"
+    },
+    {
+      "sample_id": "S20",
+      "question_ids": [
+        10695181,
+        14933036
+      ],
+      "cluster_id": 8267653,
+      "cluster_size": 7,
+      "titles": [
+        "Android: Populating a listview from MySQL database?",
+        "List view not displaying"
+      ],
+      "label": "distinct",
+      "reason": "一题已有列表，想在一行放多个字段；另一题的自定义列表连接数据后根本没有显示。"
+    },
+    {
+      "sample_id": "S21",
+      "question_ids": [
+        35617071,
+        35856600
+      ],
+      "cluster_id": 35617071,
+      "cluster_size": 2,
+      "titles": [
+        "how to update child table in mysql",
+        "Can I update child table without updating parent table"
+      ],
+      "label": "distinct",
+      "reason": "一题要对多条子记录做增删同步，另一题只问能否单独更新一条子记录的普通列。"
+    },
+    {
+      "sample_id": "S22",
+      "question_ids": [
+        8663629,
+        24918034
+      ],
+      "cluster_id": 8663629,
+      "cluster_size": 2,
+      "titles": [
+        "New mySQL query or POST info from page to page?",
+        "What is more efficient? Do sql query inside php code or post data to the php code?"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在权衡 PHP 的下一次请求是重新从数据库取数据，还是由客户端回传已有数据。"
+    },
+    {
+      "sample_id": "S23",
+      "question_ids": [
+        16198316,
+        30479983
+      ],
+      "cluster_id": 12220161,
+      "cluster_size": 7,
+      "titles": [
+        "Java mysql connection fails in second class",
+        "Connect mysql with java"
+      ],
+      "label": "distinct",
+      "reason": "一题的 JDBC 连接已经可用，问题出在第二个类里复用连接；另一题在排查首次配置建连。"
+    },
+    {
+      "sample_id": "S24",
+      "question_ids": [
+        15607883,
+        16266251
+      ],
+      "cluster_id": 15607883,
+      "cluster_size": 3,
+      "titles": [
+        "get the User data who logged in",
+        "Int php variables by mysql"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要在其他 PHP 页面按当前登录用户的会话标识查询该用户的数据。"
+    },
+    {
+      "sample_id": "S25",
+      "question_ids": [
+        3562366,
+        9578206
+      ],
+      "cluster_id": 3562366,
+      "cluster_size": 12,
+      "titles": [
+        "php remote login to mysql db",
+        "Database connection from one server to another server"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要用 PHP 从一台 Web 服务器连接另一台机器上的 MySQL，需要远程连接和该来访主机的授权。"
+    },
+    {
+      "sample_id": "S26",
+      "question_ids": [
+        21979798,
+        22059176
+      ],
+      "cluster_id": 253378,
+      "cluster_size": 37,
+      "titles": [
+        "PHP mysql fetch array error",
+        "First Query Doesn't Fully Execute"
+      ],
+      "label": "distinct",
+      "reason": "一题对 INSERT 的执行结果调用抓行函数，另一题需要处理返回失败的 SELECT 子查询。"
+    },
+    {
+      "sample_id": "S27",
+      "question_ids": [
+        8207043,
+        38599575
+      ],
+      "cluster_id": 633762,
+      "cluster_size": 37,
+      "titles": [
+        "MySQL encoding issue with Turkish characters",
+        "Displaying ñ on PHP from a mysql database"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要在 PHP 网页正确显示从 MySQL 读出的非 ASCII 字符，需要统一连接和显示编码。"
+    },
+    {
+      "sample_id": "S28",
+      "question_ids": [
+        1901457,
+        29860021
+      ],
+      "cluster_id": 253378,
+      "cluster_size": 37,
+      "titles": [
+        "php warning mysql_fetch_assoc",
+        "Problems Outputting PHP from MySQL"
+      ],
+      "label": "duplicate",
+      "reason": "两题都是 SELECT 没产生可用结果集却直接调用抓行函数，需要先检查查询返回值和数据库错误。"
+    },
+    {
+      "sample_id": "S29",
+      "question_ids": [
+        19361666,
+        31747826
+      ],
+      "cluster_id": 6192651,
+      "cluster_size": 8,
+      "titles": [
+        "MySQL select Current_timestamp between",
+        "PHP query between two dates?"
+      ],
+      "label": "distinct",
+      "reason": "一题用无效的日期字面量查两个给定日期之间的记录，另一题要查已经超过到期日期的设备。"
+    },
+    {
+      "sample_id": "S30",
+      "question_ids": [
+        35539143,
+        59275601
+      ],
+      "cluster_id": 6984862,
+      "cluster_size": 6,
+      "titles": [
+        "Calculating Age from Date of Birth with where condition on Age in MySQL",
+        "SQL age check to current date"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要按生日相对于当前日期计算年龄并过滤年轻于指定年龄的记录。"
+    }
+  ]
+}

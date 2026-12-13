@@ -1,0 +1,229 @@
+{
+  "candidate_pool": 209151,
+  "candidate_budget": 61375,
+  "selection": "Maximize positive candidate hits on the first 27 community pairs. Break ties by preferring no special treatment for rank one, then minimizing changes from the original thresholds.",
+  "later_32_used_for_selection": false,
+  "calibrated": {
+    "lexical_min": 0.5352282941341401,
+    "embedding_min": 0.7333239316940308,
+    "top1_margin": 0.015,
+    "top1_min": 0.7183239316940307,
+    "candidates": 61375,
+    "top1_only": 4700,
+    "development_hits": 8,
+    "later_community_hits": 17,
+    "not_scored_in_original_or_top5": 0
+  },
+  "grid": [
+    {
+      "lexical_min": 0.5352282941341401,
+      "embedding_min": 0.7333239316940308,
+      "top1_margin": 0.015,
+      "top1_min": 0.7183239316940307,
+      "candidates": 61375,
+      "top1_only": 4700,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.55,
+      "embedding_min": 0.7328101992607117,
+      "top1_margin": 0.015,
+      "top1_min": 0.7178101992607117,
+      "candidates": 61375,
+      "top1_only": 4679,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.52,
+      "embedding_min": 0.7340189218521118,
+      "top1_margin": 0.015,
+      "top1_min": 0.7190189218521118,
+      "candidates": 61375,
+      "top1_only": 4725,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.57,
+      "embedding_min": 0.7323335409164429,
+      "top1_margin": 0.015,
+      "top1_min": 0.7173335409164429,
+      "candidates": 61375,
+      "top1_only": 4671,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.5,
+      "embedding_min": 0.7352087640762329,
+      "top1_margin": 0.015,
+      "top1_min": 0.7202087640762329,
+      "candidates": 61375,
+      "top1_only": 4721,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.6,
+      "embedding_min": 0.731840968132019,
+      "top1_margin": 0.015,
+      "top1_min": 0.716840968132019,
+      "candidates": 61375,
+      "top1_only": 4642,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.64,
+      "embedding_min": 0.7315247201919556,
+      "top1_margin": 0.015,
+      "top1_min": 0.7165247201919556,
+      "candidates": 61375,
+      "top1_only": 4612,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.5352282941341401,
+      "embedding_min": 0.7376170754432678,
+      "top1_margin": 0.03,
+      "top1_min": 0.7076170754432678,
+      "candidates": 61375,
+      "top1_only": 9236,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.55,
+      "embedding_min": 0.737077534198761,
+      "top1_margin": 0.03,
+      "top1_min": 0.707077534198761,
+      "candidates": 61375,
+      "top1_only": 9221,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.52,
+      "embedding_min": 0.7383670806884766,
+      "top1_margin": 0.03,
+      "top1_min": 0.7083670806884765,
+      "candidates": 61375,
+      "top1_only": 9260,
+      "development_hits": 8,
+      "later_community_hits": 16
+    },
+    {
+      "lexical_min": 0.57,
+      "embedding_min": 0.7365583181381226,
+      "top1_margin": 0.03,
+      "top1_min": 0.7065583181381225,
+      "candidates": 61375,
+      "top1_only": 9192,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.5,
+      "embedding_min": 0.7397282719612122,
+      "top1_margin": 0.03,
+      "top1_min": 0.7097282719612121,
+      "candidates": 61375,
+      "top1_only": 9298,
+      "development_hits": 8,
+      "later_community_hits": 15
+    },
+    {
+      "lexical_min": 0.6,
+      "embedding_min": 0.7360556125640869,
+      "top1_margin": 0.03,
+      "top1_min": 0.7060556125640869,
+      "candidates": 61375,
+      "top1_only": 9190,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.64,
+      "embedding_min": 0.7356979537010193,
+      "top1_margin": 0.03,
+      "top1_min": 0.7056979537010193,
+      "candidates": 61375,
+      "top1_only": 9194,
+      "development_hits": 8,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.5352282941341401,
+      "embedding_min": 0.7289788126945496,
+      "top1_margin": 0.0,
+      "top1_min": 0.7289788126945496,
+      "candidates": 61375,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.55,
+      "embedding_min": 0.7284839749336243,
+      "top1_margin": 0.0,
+      "top1_min": 0.7284839749336243,
+      "candidates": 61375,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.52,
+      "embedding_min": 0.7296489477157593,
+      "top1_margin": 0.0,
+      "top1_min": 0.7296489477157593,
+      "candidates": 61375,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.57,
+      "embedding_min": 0.728061318397522,
+      "top1_margin": 0.0,
+      "top1_min": 0.728061318397522,
+      "candidates": 61375,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.5,
+      "embedding_min": 0.7307904958724976,
+      "top1_margin": 0.0,
+      "top1_min": 0.7307904958724976,
+      "candidates": 61375,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.6,
+      "embedding_min": 0.7276207208633424,
+      "top1_margin": 0.0,
+      "top1_min": 0.7276207208633424,
+      "candidates": 61374,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    },
+    {
+      "lexical_min": 0.64,
+      "embedding_min": 0.727318525314331,
+      "top1_margin": 0.0,
+      "top1_min": 0.727318525314331,
+      "candidates": 61375,
+      "top1_only": 0,
+      "development_hits": 6,
+      "later_community_hits": 17
+    }
+  ]
+}

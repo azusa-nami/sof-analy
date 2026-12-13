@@ -1,0 +1,568 @@
+{
+  "run": "long-context.Cpqf7C",
+  "sampling": "Uniform without replacement from all unordered question pairs sharing a final cluster.",
+  "seed": 2026120701,
+  "population": 7651286,
+  "sample_size": 30,
+  "review": "One blinded subagent judged each pair once from title, tags and body. Both duplicate and related count as positive. Bodies longer than 4000 characters retain the first 3200 and last 800. The reviewer requested and read L30 B in full.",
+  "counts": {
+    "duplicate": 5,
+    "related": 19,
+    "distinct": 6
+  },
+  "positive": 24,
+  "precision": 0.8,
+  "false_merge_rate": 0.2,
+  "precision_wilson_95": [
+    0.6269430358685175,
+    0.9049489282271013
+  ],
+  "community_recall": 0.16849364791288565,
+  "approximate_f1": 0.27835994303275613,
+  "baseline_revised_precision": 0.3333333333333333,
+  "baseline_community_recall": 0.1382940108892922,
+  "baseline_approximate_f1": 0.19548486403283732,
+  "distinct_sampled_clusters": 27,
+  "results": [
+    {
+      "id": "L01",
+      "label": "duplicate",
+      "reason": "两题都把 PHP 的 MySQL 查询返回的布尔值交给逐行读取函数，触发需要结果集却收到布尔值的警告。",
+      "question_ids": [
+        14306455,
+        47004323
+      ],
+      "cluster_id": 169520,
+      "cluster_size": 366,
+      "pair_ticket": 958288,
+      "titles": [
+        "PHP warning: mysql_fetch_array() expects parameter 1",
+        "Why have error in Warning: mysql_fetch_assoc() expects parameter 1 to be resource, boolean given in C:\\wamp64\\www\\ejeplo4\\dbcontroller.php on line 20"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L02",
+      "label": "related",
+      "reason": "两题都在执行 PDO 插入时因占位符与实际绑定未正确对应而报 HY093，一题使用命名参数包装器，另一题在位置参数尚未全部绑定时执行。",
+      "question_ids": [
+        28073314,
+        28962424
+      ],
+      "cluster_id": 1861686,
+      "cluster_size": 383,
+      "pair_ticket": 5510501,
+      "titles": [
+        "PDO : Invalid parameter number: parameter was not defined",
+        "foreach bind value `Invalid parameter number` php pdo"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L03",
+      "label": "distinct",
+      "reason": "A 查看的是 PDO 语句对象而需要核查实际读取的结果，B 的查询方法无法访问类外定义的 PDO 连接。",
+      "question_ids": [
+        20905034,
+        53944934
+      ],
+      "cluster_id": 405782,
+      "cluster_size": 263,
+      "pair_ticket": 1749594,
+      "titles": [
+        "PHP PDO Select query not selecting rows from database",
+        "Get data from database inside classes in PHP"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L04",
+      "label": "related",
+      "reason": "两题都按用户 ID 匹配来源记录并取回用户表中的字段，B 还需合并两个来源并去除重复邮箱。",
+      "question_ids": [
+        11081698,
+        31206048
+      ],
+      "cluster_id": 1002452,
+      "cluster_size": 27,
+      "pair_ticket": 3929851,
+      "titles": [
+        "Select DISTINCT values form two tables and comparing those two tables",
+        "Merge column from two tables then connect with another table"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L05",
+      "label": "duplicate",
+      "reason": "两题都要在 MySQL 中按类别分组并按组内顺序各取两行，普通的全表 LIMIT 无法满足要求。",
+      "question_ids": [
+        3140589,
+        27329881
+      ],
+      "cluster_id": 302943,
+      "cluster_size": 126,
+      "pair_ticket": 1392569,
+      "titles": [
+        "MySql Query: Select top 3 rows from table for each category",
+        "categories for each data in database by a specific id and only allow get 2 for each categories mysql"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L06",
+      "label": "related",
+      "reason": "两题的 MySQL 1064 都由未加引用的保留字列名触发，分别在 INSERT 中使用 desc 和在建表时使用 change。",
+      "question_ids": [
+        8200174,
+        12993383
+      ],
+      "cluster_id": 454533,
+      "cluster_size": 585,
+      "pair_ticket": 2066763,
+      "titles": [
+        "Can't use column name \"desc\" in mysql",
+        "MySQL DDL error creating tables"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L07",
+      "label": "related",
+      "reason": "两题都要在注册写入前按用户名查重，核心是执行一次针对该用户名的查询并正确判断是否返回记录。",
+      "question_ids": [
+        32803541,
+        59059211
+      ],
+      "cluster_id": 926989,
+      "cluster_size": 152,
+      "pair_ticket": 3665767,
+      "titles": [
+        "If variable is in db then stop- if variable is not- then enter it",
+        "Having a problem with prepared number of rows statement"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L08",
+      "label": "related",
+      "reason": "两题都需先确定每组最新时间，A 只保留每组的最新结果，B 用该时间安排会话组顺序并保留组内消息。",
+      "question_ids": [
+        3378049,
+        27735171
+      ],
+      "cluster_id": 864870,
+      "cluster_size": 139,
+      "pair_ticket": 3602085,
+      "titles": [
+        "Is there a [straightforward] way to order results *first*, *then* group by another column, with SQL?",
+        "MySQL order by date then order by an id"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L09",
+      "label": "related",
+      "reason": "两题都在 MySQL 插入四字节 emoji 时遇到字符集链路问题，分别表现为问号替换和 1366 错误，需核对客户端连接及目标列的实际编码。",
+      "question_ids": [
+        24087081,
+        45756840
+      ],
+      "cluster_id": 2762101,
+      "cluster_size": 135,
+      "pair_ticket": 6096664,
+      "titles": [
+        "emoji insert ?? in database utf8mb4_bin mysql",
+        "MySQL utf8mb4 unicode (Smiles)"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L10",
+      "label": "related",
+      "reason": "两题都要把 MySQL 的父子菜单记录渲染成正确嵌套的 HTML，B 还需修正手风琴菜单容器的闭合和无子项节点的输出。",
+      "question_ids": [
+        10926472,
+        23416692
+      ],
+      "cluster_id": 1004005,
+      "cluster_size": 60,
+      "pair_ticket": 3931433,
+      "titles": [
+        "Mysql/php tree navigation menu",
+        "Hierarchical tree menu - PHP / MySQL"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L11",
+      "label": "related",
+      "reason": "两题都在使用 IN 类谓词的查询中遇到子查询返回多行的错误，B 可定位到 SELECT 中的标量子查询，A 给出的 IN 子句本身无法复现该错。",
+      "question_ids": [
+        51690189,
+        66434574
+      ],
+      "cluster_id": 462962,
+      "cluster_size": 88,
+      "pair_ticket": 2219186,
+      "titles": [
+        "How SELECT Product from Same Supplier, Get this ERROR Subquery returns more than 1 row",
+        "I'm using the IN operator yet I still get the error: 'Subquery returns more than 1 row'"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L12",
+      "label": "distinct",
+      "reason": "A 的故障阶段是提交后执行 UPDATE，B 的故障出在按用户名读取记录并用结果填充编辑表单。",
+      "question_ids": [
+        18539927,
+        23174380
+      ],
+      "cluster_id": 136288,
+      "cluster_size": 774,
+      "pair_ticket": 683545,
+      "titles": [
+        "Updating data into mysql not working",
+        "Fetching data from MySQL database using PHP, Displaying it in a form for editing"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L13",
+      "label": "duplicate",
+      "reason": "两题都在 PHP 中对当前执行路径上未初始化为 PDO 对象的变量调用 prepare 并报同一个致命错误。",
+      "question_ids": [
+        6837403,
+        38639491
+      ],
+      "cluster_id": 2205043,
+      "cluster_size": 121,
+      "pair_ticket": 5781799,
+      "titles": [
+        "Fatal error: Call to a member function prepare() on a non-object with PDO",
+        "Call to a member function prepare() on a non-object pdo"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L14",
+      "label": "related",
+      "reason": "两题都在单次批量插入时遇到意外的 1062，需将本次所有待插入行与实际唯一索引对照，分别核查额外索引和 INSERT SELECT 产生的重复键。",
+      "question_ids": [
+        9303788,
+        23979618
+      ],
+      "cluster_id": 514018,
+      "cluster_size": 243,
+      "pair_ticket": 2304186,
+      "titles": [
+        "MySql complains about 'Duplicate entry' though unique data is being entered",
+        "Duplicate entry for key mysql"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L15",
+      "label": "related",
+      "reason": "两题都已进入 PHP 登录的密码校验分支却拒绝输入，核心是让提交值的验证方式与数据库实际保存的密码格式匹配。",
+      "question_ids": [
+        41190149,
+        43202559
+      ],
+      "cluster_id": 1112962,
+      "cluster_size": 740,
+      "pair_ticket": 4313159,
+      "titles": [
+        "Php Login Page not working properly",
+        "PHP PDO login form fails"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L16",
+      "label": "related",
+      "reason": "两题都可用笛卡尔积枚举配对，A 组合频道和日期并避免重复写入，B 对同一列自连接并过滤自身组合及逆序重复。",
+      "question_ids": [
+        20877033,
+        22509413
+      ],
+      "cluster_id": 3254832,
+      "cluster_size": 19,
+      "pair_ticket": 6230342,
+      "titles": [
+        "MySQL autogenerate all possible combinations as rows",
+        "mysql find all the possible combinations of one column"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L17",
+      "label": "related",
+      "reason": "两题都需在 MySQL 的逗号分隔列中按完整值做成员匹配，B 把相同判断扩展到多个候选值和两个列。",
+      "question_ids": [
+        50372957,
+        56313805
+      ],
+      "cluster_id": 1142246,
+      "cluster_size": 115,
+      "pair_ticket": 4368051,
+      "titles": [
+        "Mysql WHERE IN Comma Separated",
+        "Unable to search single number and comma separated string in same query"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L18",
+      "label": "related",
+      "reason": "两题都用反连接筛出在另一张表中没有匹配的行，B 还需把通过重复分组产生的间接匹配一并排除。",
+      "question_ids": [
+        1859990,
+        13219933
+      ],
+      "cluster_id": 367863,
+      "cluster_size": 200,
+      "pair_ticket": 1585873,
+      "titles": [
+        "How to retrieve all of the records which dont have any reference in another table?",
+        "MySQL: Show specific records from table?"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L19",
+      "label": "distinct",
+      "reason": "A 只判断拼出的 INSERT 字符串而未执行数据库写入，B 在写入前移动上传文件时就因目录访问被拒绝而失败。",
+      "question_ids": [
+        19915615,
+        27545181
+      ],
+      "cluster_id": 450876,
+      "cluster_size": 643,
+      "pair_ticket": 1925494,
+      "titles": [
+        "File path will not save in db",
+        "Warning: move_uploaded_file(upload/200.jpg): failed to open stream"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L20",
+      "label": "related",
+      "reason": "两题都要让用户的角色或群组关联与多选表单提交的完整集合一致，分别表现为未删除取消项和误删仍选中的项。",
+      "question_ids": [
+        4083644,
+        38831340
+      ],
+      "cluster_id": 4083644,
+      "cluster_size": 3,
+      "pair_ticket": 6435346,
+      "titles": [
+        "PHP Check-Boxes and Actions",
+        "Issue with storing values of Multiselect in database"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L21",
+      "label": "related",
+      "reason": "两题都在调用 PDO prepare 时收到非对象错误，B 可定位到函数内的变量作用域，A 只证明某次转储含 PDO，仍需核对失败调用处的对象。",
+      "question_ids": [
+        16326944,
+        46186786
+      ],
+      "cluster_id": 2205043,
+      "cluster_size": 121,
+      "pair_ticket": 5783484,
+      "titles": [
+        "call to a member function prepare() on a non-object even having PDO object",
+        "php fatal error on prepare()"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L22",
+      "label": "related",
+      "reason": "两题的 PDO execute 都因参数与 SQL 占位符不对应而报 HY093，分别需核对命名参数的大小写和动态生成的位置参数分隔。",
+      "question_ids": [
+        26800428,
+        27633477
+      ],
+      "cluster_id": 1861686,
+      "cluster_size": 383,
+      "pair_ticket": 5507415,
+      "titles": [
+        "ERROR IN PARAMETER PHP >> PDOStatement::execute(): SQLSTATE[HY093]: Invalid parameter number: parameter was not defined",
+        "Invalid parameter number SQL request in PHP"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L23",
+      "label": "related",
+      "reason": "两题都可用正确的 JDBC 预处理写法完成 MySQL 写入，A 直接拼接未加引号的文本，B 绑定参数后又把原 SQL 传给执行方法。",
+      "question_ids": [
+        10672478,
+        29468323
+      ],
+      "cluster_id": 3835375,
+      "cluster_size": 169,
+      "pair_ticket": 6365350,
+      "titles": [
+        "JDBC MySQL query error?",
+        "prepared statement java gives me SQL errors when I use question marks"
+      ],
+      "any_body_truncated": true,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L24",
+      "label": "duplicate",
+      "reason": "两题都要以类别为标题，用一次查询取得 MySQL 行并在 PHP 中按类别输出条目列表。",
+      "question_ids": [
+        11712407,
+        17286893
+      ],
+      "cluster_id": 11710271,
+      "cluster_size": 3,
+      "pair_ticket": 7185527,
+      "titles": [
+        "Creating a bullet list using mysql table data",
+        "PHP / Mysql -> Best way to make a indexed/categorized list"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L25",
+      "label": "duplicate",
+      "reason": "两题都要取得刚插入用户的自增 ID，并立即将它用于关联表的后续插入。",
+      "question_ids": [
+        5178697,
+        7363656
+      ],
+      "cluster_id": 5178697,
+      "cluster_size": 9,
+      "pair_ticket": 6763460,
+      "titles": [
+        "MySQL Insert into multiple tables? (Database normalization?)",
+        "MySql Insert to multiple tables based on the ID generated in the first table"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L26",
+      "label": "related",
+      "reason": "两题都要从另一台机器上的 PHP 访问 MySQL，核心是确认远程端点和账号的主机及库权限，A 没贴出驱动的具体错误。",
+      "question_ids": [
+        6802198,
+        14438544
+      ],
+      "cluster_id": 282084,
+      "cluster_size": 198,
+      "pair_ticket": 1355902,
+      "titles": [
+        "Cannot connect to my hosting service's MySql database. NB",
+        "Connect to mysql on a different server"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L27",
+      "label": "distinct",
+      "reason": "A 优化的是日期范围内按实体聚合的大表扫描，B 已使用日期索引，卡在对日期表达式分组并按原时间列排序。",
+      "question_ids": [
+        3875352,
+        28505582
+      ],
+      "cluster_id": 512909,
+      "cluster_size": 105,
+      "pair_ticket": 2293767,
+      "titles": [
+        "How to optimize a query that's using group by on a large number of rows",
+        "Index using temporary and filesort"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L28",
+      "label": "distinct",
+      "reason": "A 要按多个字段中搜索词的出现次数给结果排序，B 要排查已有 MySQL 全文索引对某个词给出零分。",
+      "question_ids": [
+        12626231,
+        35686660
+      ],
+      "cluster_id": 344199,
+      "cluster_size": 258,
+      "pair_ticket": 1530368,
+      "titles": [
+        "How can I detect exact searches on my search engine",
+        "Mysql match function"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L29",
+      "label": "distinct",
+      "reason": "A 在排查登录表单入参和预处理结果行数，B 的示例在条件分支语法和行数比较上已有独立错误。",
+      "question_ids": [
+        11917330,
+        36628275
+      ],
+      "cluster_id": 1112962,
+      "cluster_size": 740,
+      "pair_ticket": 4098305,
+      "titles": [
+        "Unsure of issue with PHP login",
+        "Username & Password validation PHP MySql"
+      ],
+      "any_body_truncated": false,
+      "reviewed_with_supplement": false
+    },
+    {
+      "id": "L30",
+      "label": "related",
+      "reason": "两题都需把被勾选行的真实 ID 传给 PHP 后按 ID 删除，A 的表单引用错变量，B 的 Ajax 没有收集复选框 ID 且请求字段与 PHP 读取字段不一致。",
+      "question_ids": [
+        10145717,
+        54080090
+      ],
+      "cluster_id": 1927977,
+      "cluster_size": 141,
+      "pair_ticket": 5604547,
+      "titles": [
+        "Deleting multiple rows using checkboxes, PHP and MySQL",
+        "How to delete one or multiple rows with a checkbox in a MysQl database?"
+      ],
+      "any_body_truncated": true,
+      "reviewed_with_supplement": true
+    }
+  ]
+}

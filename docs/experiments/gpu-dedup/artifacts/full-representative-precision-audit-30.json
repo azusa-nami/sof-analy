@@ -1,0 +1,1140 @@
+{
+  "sampling": "Uniform without replacement over all unordered question pairs sharing a final cluster, independently for each run.",
+  "review": "Three blinded subagents, one judgment per pair. duplicate and related both count as repeating the same task; related requires a substantially transferable concrete core solution. Bodies over 4000 characters retain the first 3200 and last 800.",
+  "runs": {
+    "boundary": {
+      "seed": 2026120601,
+      "population": 2175018,
+      "sample_size": 30,
+      "positive": 13,
+      "counts": {
+        "duplicate": 6,
+        "related": 7,
+        "distinct": 17,
+        "uncertain": 0
+      },
+      "precision": 0.43333333333333335,
+      "precision_if_all_uncertain_positive": 0.43333333333333335,
+      "precision_wilson_95": [
+        0.2737748557646652,
+        0.6080269299918639
+      ],
+      "confirmed_false_merge_rate": 0.5666666666666667,
+      "distinct_sampled_clusters": 28,
+      "records_with_truncated_body": 2,
+      "sampled_pair_count_by_cluster_size": {
+        "less_than_100": 19,
+        "100_or_more": 11
+      },
+      "results": [
+        {
+          "id": "P01",
+          "label": "distinct",
+          "reason": "一题是 SELECT 查询的结果行数在重复请求间交替变化，另一题是在 DELETE 成功后误用 mysql_num_rows 读取删除行数。",
+          "blind_packet": 1,
+          "question_ids": [
+            8113968,
+            28145783
+          ],
+          "cluster_id": 1935397,
+          "cluster_size": 24,
+          "pair_ticket": 921561,
+          "titles": [
+            "mysql_num_rows return 0 in the second query",
+            "Mysql_num_rows not returning any value"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P02",
+          "label": "distinct",
+          "reason": "A 的建表顺序使外键先引用尚未创建的表，B 的外键则指向已有表中未建索引的 employees.name。",
+          "blind_packet": 2,
+          "question_ids": [
+            23459833,
+            49004958
+          ],
+          "cluster_id": 7367485,
+          "cluster_size": 153,
+          "pair_ticket": 1693323,
+          "titles": [
+            "Error Code: 1215 in mysql cannot add foreign key constraint",
+            "MySQL Adding Foreign Key Error 1215"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P04",
+          "label": "distinct",
+          "reason": "一题的表单提交字段名与 INSERT 分支的判断条件不一致，另一题的表单嵌套且 INSERT 对表名使用了单引号。",
+          "blind_packet": 1,
+          "question_ids": [
+            21210968,
+            23472318
+          ],
+          "cluster_id": 1886576,
+          "cluster_size": 274,
+          "pair_ticket": 892454,
+          "titles": [
+            "Data is not inserting (php to phpmyadmi database)",
+            "HTML form not inserting into MySQL DB"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P07",
+          "label": "duplicate",
+          "reason": "两题都要在第一个下拉框变化时向 PHP 发请求，按选中值查询 MySQL，并用返回选项填充已有的第二个下拉框。",
+          "blind_packet": 1,
+          "question_ids": [
+            9728242,
+            41583687
+          ],
+          "cluster_id": 2680289,
+          "cluster_size": 151,
+          "pair_ticket": 1124380,
+          "titles": [
+            "Using Jquery, mysql, and php I need the results of one dropdown select to alter the choices in a second dropdown",
+            "Dynamic change of drop down in php my sql"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P09",
+          "label": "distinct",
+          "reason": "前者要理解 Kubernetes 的端口映射和集群内外的访问入口，后者已使用集群内服务地址，但服务选择器与 Pod 标签不匹配。",
+          "blind_packet": 3,
+          "question_ids": [
+            56069905,
+            63932282
+          ],
+          "cluster_id": 40574651,
+          "cluster_size": 24,
+          "pair_ticket": 2145412,
+          "titles": [
+            "How can I connect to my mysql pod or node of mysql in k8s?",
+            "Kubernetes - cannot connect to MySQL pod from other pod inside cluster although service exists"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P14",
+          "label": "related",
+          "reason": "两题都在编写为新行赋值的 MySQL 触发器，可共用正确终止各条语句并通过 BEFORE INSERT 和 NEW 为目标列赋值的写法。",
+          "blind_packet": 2,
+          "question_ids": [
+            28092824,
+            36445609
+          ],
+          "cluster_id": 1293957,
+          "cluster_size": 114,
+          "pair_ticket": 696545,
+          "titles": [
+            "query to create trigger in mysql",
+            "MySQL Error while creating trigger"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P15",
+          "label": "duplicate",
+          "reason": "两题都在排查看似没有其他会话占用锁名时 GET_LOCK 为何返回超时，可以沿用核实实际锁名和持锁会话的诊断思路。",
+          "blind_packet": 3,
+          "question_ids": [
+            14594280,
+            64819539
+          ],
+          "cluster_id": 14594280,
+          "cluster_size": 3,
+          "pair_ticket": 1930879,
+          "titles": [
+            "Determine Why a Call to `GET_LOCK` Failed",
+            "Why could MariaDB GET_LOCK() timeout when the lock name is new and unique?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P18",
+          "label": "related",
+          "reason": "两题都要拒绝同一组值的任意排列，核心都是先将值排列成固定顺序再施加唯一约束，只是列数不同。",
+          "blind_packet": 3,
+          "question_ids": [
+            4781834,
+            37945736
+          ],
+          "cluster_id": 229447,
+          "cluster_size": 28,
+          "pair_ticket": 64426,
+          "titles": [
+            "Make antisymmetric key in SQL",
+            "MySQL Unique Combination Across Many Columns"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P21",
+          "label": "distinct",
+          "reason": "前者要让登录流程写入最后活动时间，后者要显示上次访问时间，修好写入语句无法完成后者的读取和展示。",
+          "blind_packet": 3,
+          "question_ids": [
+            17707738,
+            31093588
+          ],
+          "cluster_id": 17707738,
+          "cluster_size": 4,
+          "pair_ticket": 1985580,
+          "titles": [
+            "I can't seem figure out how to update my last inlog time",
+            "how can I show the users last visit"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P22",
+          "label": "distinct",
+          "reason": "一题尝试执行 MySQLi 插入且绑定值顺序与列顺序不同，另一题通过 var_dump 确认待解决的问题是表单请求的 POST 为空。",
+          "blind_packet": 1,
+          "question_ids": [
+            42127251,
+            49640246
+          ],
+          "cluster_id": 1886576,
+          "cluster_size": 274,
+          "pair_ticket": 909865,
+          "titles": [
+            "Something is wrong with my insert query php form",
+            "PHP $_POST data not being passed between pages"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P23",
+          "label": "distinct",
+          "reason": "A 是浏览器可连接而 MAMP 下的 Artisan 命令无法连接，B 是 cPanel 上的数据库用户被拒绝访问指定库。",
+          "blind_packet": 2,
+          "question_ids": [
+            25849052,
+            49963279
+          ],
+          "cluster_id": 17431970,
+          "cluster_size": 100,
+          "pair_ticket": 1977859,
+          "titles": [
+            "Artisan cannot connect to mysql",
+            "SQLSTATE[HY000] [1044] Access denied for user in cPanel"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P25",
+          "label": "related",
+          "reason": "两题都能把当天时间戳按小时分组再计数，投票题只需增加按赞成和反对划分的计数维度。",
+          "blind_packet": 1,
+          "question_ids": [
+            10373091,
+            36588181
+          ],
+          "cluster_id": 1633293,
+          "cluster_size": 32,
+          "pair_ticket": 805980,
+          "titles": [
+            "How to split PHP array by hours",
+            "Splitting data based on time(hour) efficiently"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P28",
+          "label": "distinct",
+          "reason": "一题的表单和 PHP 连接参数及 POST 值拼接有语法问题，另一题已收到表单值但混用了 mysql 连接与 mysqli 查询且未选择目标库。",
+          "blind_packet": 1,
+          "question_ids": [
+            18950712,
+            37485884
+          ],
+          "cluster_id": 1886576,
+          "cluster_size": 274,
+          "pair_ticket": 889716,
+          "titles": [
+            "How do I retrieve data from HTML form in MySQL using PHP?",
+            "Mysql insert error from html form"
+          ],
+          "any_body_truncated": true
+        },
+        {
+          "id": "P29",
+          "label": "duplicate",
+          "reason": "两题都从实体与标签的关联表中查找包含全部指定标签的实体，可按实体分组并核对匹配的不同标签数。",
+          "blind_packet": 2,
+          "question_ids": [
+            23139237,
+            33562341
+          ],
+          "cluster_id": 5128603,
+          "cluster_size": 19,
+          "pair_ticket": 1537718,
+          "titles": [
+            "MySQL: How to select rows based on other rows?",
+            "MySql: Select items what have all the values"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P31",
+          "label": "distinct",
+          "reason": "一题的 UPDATE 在 WHERE 前多写了逗号，另一题的语句只在使用变量 ID 时无法更新，需检查变量值或匹配行。",
+          "blind_packet": 1,
+          "question_ids": [
+            29049623,
+            46687856
+          ],
+          "cluster_id": 1130247,
+          "cluster_size": 390,
+          "pair_ticket": 595970,
+          "titles": [
+            "UPDATE data not working with PHP MySQL",
+            "update query is not working in php mysql"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P33",
+          "label": "distinct",
+          "reason": "前者要找出 SELECT 失败并返回布尔值的原因，后者的 UPDATE 成功也只返回布尔值，应通过受影响行数判断更新结果。",
+          "blind_packet": 3,
+          "question_ids": [
+            14176783,
+            55187020
+          ],
+          "cluster_id": 886201,
+          "cluster_size": 115,
+          "pair_ticket": 352606,
+          "titles": [
+            "Warning: mysql_num_rows() expects parameter 1 to be resource, boolean given on line 26",
+            "mysqli_num_rows($result)==0 returning error"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P34",
+          "label": "related",
+          "reason": "两题都要按换行切分文本框内容并逐行插入记录，WordPress 一题还需将每行拆成多个字段并使用 wpdb 写入。",
+          "blind_packet": 1,
+          "question_ids": [
+            10279743,
+            41338141
+          ],
+          "cluster_id": 3990988,
+          "cluster_size": 24,
+          "pair_ticket": 1397844,
+          "titles": [
+            "Save lines from textarea to database",
+            "multiple insert textarea with php"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P36",
+          "label": "duplicate",
+          "reason": "两题的 SELECT 都因表名未按 MySQL 标识符规则引用而报错，都可通过使用反引号修正表名。",
+          "blind_packet": 3,
+          "question_ids": [
+            20855101,
+            28568657
+          ],
+          "cluster_id": 818434,
+          "cluster_size": 45,
+          "pair_ticket": 327162,
+          "titles": [
+            "Query fails when getting data from MySQL database",
+            "SQL Syntax Error select * from"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P38",
+          "label": "distinct",
+          "reason": "A 的 PHP 已能执行，需要遍历查询结果并生成多行 HTML，B 已有行循环但服务器把 PHP 源码直接送给浏览器。",
+          "blind_packet": 2,
+          "question_ids": [
+            14825417,
+            30971590
+          ],
+          "cluster_id": 1999815,
+          "cluster_size": 148,
+          "pair_ticket": 938055,
+          "titles": [
+            "Displaying all records in a mysql table",
+            "how to create a table in php with mysql?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P41",
+          "label": "related",
+          "reason": "两题的 NULL 均可从存储过程中同名标识符遮蔽的问题入手，B 还须规定多行查询结果如何赋给单个输出参数。",
+          "blind_packet": 2,
+          "question_ids": [
+            13833804,
+            45936970
+          ],
+          "cluster_id": 5962817,
+          "cluster_size": 68,
+          "pair_ticket": 1606935,
+          "titles": [
+            "Mysql - Stored procedure OUT variable return null",
+            "procedure returns null value"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P42",
+          "label": "distinct",
+          "reason": "前者在零条结果时生成了负数 LIMIT 偏移，后者的下一页链接丢失了搜索词和下拉选项参数。",
+          "blind_packet": 3,
+          "question_ids": [
+            16133452,
+            18686996
+          ],
+          "cluster_id": 3298046,
+          "cluster_size": 65,
+          "pair_ticket": 1245073,
+          "titles": [
+            "MySQL/PHP Search with pagination",
+            "Error with my pagination/search script"
+          ],
+          "any_body_truncated": true
+        },
+        {
+          "id": "P45",
+          "label": "related",
+          "reason": "两题都要沿父 ID 找到任意深度节点的顶层祖先，前者还要把得到的 ID 写入新建目录记录。",
+          "blind_packet": 3,
+          "question_ids": [
+            2996157,
+            50908276
+          ],
+          "cluster_id": 2782525,
+          "cluster_size": 15,
+          "pair_ticket": 1145048,
+          "titles": [
+            "SQL query root parent child records",
+            "sql - Get top parent of specified record"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P46",
+          "label": "distinct",
+          "reason": "一题的 LOAD DATA INFILE 障碍在文件路径和行结束符，另一题要识别 CSV 数值字段外围的双引号。",
+          "blind_packet": 1,
+          "question_ids": [
+            21225650,
+            24370020
+          ],
+          "cluster_id": 3635166,
+          "cluster_size": 92,
+          "pair_ticket": 1358517,
+          "titles": [
+            "LOAD DATA INFILE - FIELDS TERMINATED error",
+            "load data infile syntax in mysql"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P47",
+          "label": "duplicate",
+          "reason": "两题都要在 Java JDBC 的结果元数据中读取 SQL AS 列别名，均可用 getColumnLabel 取得。",
+          "blind_packet": 2,
+          "question_ids": [
+            6732736,
+            21917990
+          ],
+          "cluster_id": 6732736,
+          "cluster_size": 3,
+          "pair_ticket": 1651960,
+          "titles": [
+            "rs.getMetaData().getColumnName(i) with aliased columns on mysql",
+            "How to effectively get \"AS\" column name like ResultSetMetaData?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P48",
+          "label": "duplicate",
+          "reason": "两题都是用 Python 连接 MySQL 时因客户端不支持 caching_sha2_password 认证插件而失败。",
+          "blind_packet": 3,
+          "question_ids": [
+            50557234,
+            67173351
+          ],
+          "cluster_id": 25815143,
+          "cluster_size": 15,
+          "pair_ticket": 2065431,
+          "titles": [
+            "Authentication plugin 'caching_sha2_password' is not supported",
+            "Error: Authentication plugin 'caching_sha2_password' is not supported"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P50",
+          "label": "distinct",
+          "reason": "A 的单条 INSERT 改用 PDO 后报 SQL 语法错误，B 要弄清 PDO 写入结果如何判断以及后续 SELECT 的结果如何读取。",
+          "blind_packet": 2,
+          "question_ids": [
+            25830167,
+            31155681
+          ],
+          "cluster_id": 11157373,
+          "cluster_size": 24,
+          "pair_ticket": 1859325,
+          "titles": [
+            "Converting my apps mysql to PDO",
+            "Rewriting script from mysql_* to PDO"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P56",
+          "label": "distinct",
+          "reason": "A 要按关联两表的日期中较新者为结果排序，B 要从每个通知的多条评论中选出最新的一条。",
+          "blind_packet": 2,
+          "question_ids": [
+            28207642,
+            61352770
+          ],
+          "cluster_id": 6274054,
+          "cluster_size": 17,
+          "pair_ticket": 1627792,
+          "titles": [
+            "How to order by latest updated date between two date fields from different tables in MySQL",
+            "MySQL SELECT from 2 tables get newest records"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P58",
+          "label": "related",
+          "reason": "两题都需将外键的引用目标改为父表中实际存在且有合适索引的键，一题涉及复合列顺序，另一题涉及列名拼写。",
+          "blind_packet": 1,
+          "question_ids": [
+            16196401,
+            21147378
+          ],
+          "cluster_id": 1003661,
+          "cluster_size": 99,
+          "pair_ticket": 449915,
+          "titles": [
+            "Why do I get error #1005 - Can't create table 'FinalProject.#sql-3875_a1' (errno: 150)",
+            "MySQL errno 150 when running create table script"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P59",
+          "label": "distinct",
+          "reason": "A 的删除代码在 PHP 7 上调用已移除的 mysql_* API，B 已使用 mysqli 但写了无效的 DELETE * 语法。",
+          "blind_packet": 2,
+          "question_ids": [
+            43002457,
+            45383310
+          ],
+          "cluster_id": 1463909,
+          "cluster_size": 160,
+          "pair_ticket": 749636,
+          "titles": [
+            "Delete MySQL row",
+            "PhP delete row from database onsubmit"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P60",
+          "label": "distinct",
+          "reason": "前者要按选定日期查询每个孩子的最新缺勤记录，后者要统计七天内按浏览器分组的图片浏览量并找出第一名，查询结构和构建器故障不同。",
+          "blind_packet": 3,
+          "question_ids": [
+            32796920,
+            60449602
+          ],
+          "cluster_id": 14925018,
+          "cluster_size": 75,
+          "pair_ticket": 1935635,
+          "titles": [
+            "laravel 5.1 eloquent query",
+            "Laravel sub-query"
+          ],
+          "any_body_truncated": false
+        }
+      ]
+    },
+    "median": {
+      "seed": 2026120602,
+      "population": 4156355,
+      "sample_size": 30,
+      "positive": 8,
+      "counts": {
+        "duplicate": 5,
+        "related": 3,
+        "distinct": 19,
+        "uncertain": 3
+      },
+      "precision": 0.26666666666666666,
+      "precision_if_all_uncertain_positive": 0.36666666666666664,
+      "precision_wilson_95": [
+        0.14182663319596317,
+        0.4444796169518888
+      ],
+      "confirmed_false_merge_rate": 0.6333333333333333,
+      "distinct_sampled_clusters": 26,
+      "records_with_truncated_body": 1,
+      "sampled_pair_count_by_cluster_size": {
+        "less_than_100": 14,
+        "100_or_more": 16
+      },
+      "results": [
+        {
+          "id": "P03",
+          "label": "duplicate",
+          "reason": "两题都要把 MySQL 返回的表名当作普通查询结果，逐行取出并在 PHP 循环中显示。",
+          "blind_packet": 3,
+          "question_ids": [
+            12072439,
+            19797928
+          ],
+          "cluster_id": 2657205,
+          "cluster_size": 44,
+          "pair_ticket": 2996840,
+          "titles": [
+            "How can I echo out all MySQL table titles in a database, by a while-loop in php",
+            "how to display all tables name from mysql database using php?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P05",
+          "label": "distinct",
+          "reason": "A 要用 PDO 判断用户名是否已有匹配记录，B 要补齐作业指定的拼接式全字段查询中密码字面量的结束引号。",
+          "blind_packet": 2,
+          "question_ids": [
+            21344610,
+            45062550
+          ],
+          "cluster_id": 926989,
+          "cluster_size": 181,
+          "pair_ticket": 1286909,
+          "titles": [
+            "I dont know how to search for a matching row with pdo",
+            "Small issue in a select query checking whether form data already exist in the database MySQL/ PHP"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P06",
+          "label": "distinct",
+          "reason": "前者要在一张表中按三个指定值分别计数，后者要联接三张表，按日期同时返回计数和明细并限制天数。",
+          "blind_packet": 3,
+          "question_ids": [
+            14438815,
+            31633668
+          ],
+          "cluster_id": 1012788,
+          "cluster_size": 63,
+          "pair_ticket": 1449108,
+          "titles": [
+            "best way to optimise 3 queries to a single one",
+            "Single or multiple queries"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P08",
+          "label": "duplicate",
+          "reason": "两题都要在可选关联表无匹配时保留主记录及其他关联数据，使用左连接即可让缺失一侧返回 NULL。",
+          "blind_packet": 2,
+          "question_ids": [
+            39428585,
+            58124308
+          ],
+          "cluster_id": 37613006,
+          "cluster_size": 3,
+          "pair_ticket": 4119047,
+          "titles": [
+            "SQL: join select multiple tables with missing row",
+            "Inner join should be optional"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P10",
+          "label": "uncertain",
+          "reason": "两题均仅通过 ODBC 执行时掉线而在 Workbench 成功，但缺少驱动跟踪或服务器日志，无法判断存储过程和 UPDATE 的掉线是否有共同成因。",
+          "blind_packet": 1,
+          "question_ids": [
+            36888768,
+            53362749
+          ],
+          "cluster_id": 36888768,
+          "cluster_size": 2,
+          "pair_ticket": 4115405,
+          "titles": [
+            "MySQL ODBC, Lost connection to MySQL server during query",
+            "I'm lost as to why this query is failing"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P11",
+          "label": "distinct",
+          "reason": "A 明确要求从入库值中删除撇号，B 要将原始 XML 描述作为 SQL 参数完整写入。",
+          "blind_packet": 2,
+          "question_ids": [
+            31728509,
+            43432155
+          ],
+          "cluster_id": 620783,
+          "cluster_size": 198,
+          "pair_ticket": 697743,
+          "titles": [
+            "Alternative for mysql_real_escape_string in mysql?",
+            "Write descriptions to a database - UTF8 - Escape?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P12",
+          "label": "distinct",
+          "reason": "前者的 PDO 更新语句把命名占位符放在引号里，后者传入的位置参数顺序和 SQL 占位位置不一致。",
+          "blind_packet": 3,
+          "question_ids": [
+            30044160,
+            51244347
+          ],
+          "cluster_id": 2388789,
+          "cluster_size": 148,
+          "pair_ticket": 2885265,
+          "titles": [
+            "PHP/PDO Connecting to Mysql, but query does not appear to be executed",
+            "Cannot update table with PHP and PDO"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P13",
+          "label": "distinct",
+          "reason": "一题把上一级选项作为待查询的列名并修复 JSON 回调，另一题以父类别 ID 为固定列的过滤值实现三级联动。",
+          "blind_packet": 1,
+          "question_ids": [
+            44693423,
+            45514605
+          ],
+          "cluster_id": 2680289,
+          "cluster_size": 200,
+          "pair_ticket": 3024734,
+          "titles": [
+            "Trouble in filling dropdownlist based on previous dropdownlist PHP AJAX DATABASE",
+            "Dynamic Drop Down for categories based on parent_id"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P16",
+          "label": "distinct",
+          "reason": "一题的 PHP 误用表单控件的 id 读取 POST，另一题的 POST 键与控件名已经一致，问题出在另一条注册和预处理执行路径。",
+          "blind_packet": 1,
+          "question_ids": [
+            18840349,
+            36976409
+          ],
+          "cluster_id": 1618629,
+          "cluster_size": 1050,
+          "pair_ticket": 2144154,
+          "titles": [
+            "PHP form not inserting data",
+            "Cannot insert data into my MySQL database with PHP"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P17",
+          "label": "distinct",
+          "reason": "A 的表单输入缺少 name，导致 PHP 取不到 POST 值，B 的字段已命名且脚本可以在没有有效 POST 时直接执行插入。",
+          "blind_packet": 2,
+          "question_ids": [
+            20038481,
+            36966569
+          ],
+          "cluster_id": 1121564,
+          "cluster_size": 81,
+          "pair_ticket": 1532428,
+          "titles": [
+            "Results not correctly being entered into SQL DB",
+            "Why is my MySQL database adding empty rows?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P19",
+          "label": "distinct",
+          "reason": "一题在收到 POST 数据后遇到原因未显示的 PDO 预处理插入失败，另一题的 MySQLi INSERT 已显示值列表引号拼接错误。",
+          "blind_packet": 1,
+          "question_ids": [
+            17336186,
+            45671643
+          ],
+          "cluster_id": 1618629,
+          "cluster_size": 1050,
+          "pair_ticket": 2123494,
+          "titles": [
+            "how to insert form values to mysql with PDO",
+            "Cannot submit form to database"
+          ],
+          "any_body_truncated": true
+        },
+        {
+          "id": "P20",
+          "label": "distinct",
+          "reason": "A 已运行插入脚本但写入的是空值，B 则在表单请求 PHP 处理地址时就得到 HTTP 404。",
+          "blind_packet": 2,
+          "question_ids": [
+            27208496,
+            43400754
+          ],
+          "cluster_id": 1618629,
+          "cluster_size": 1050,
+          "pair_ticket": 2314837,
+          "titles": [
+            "Inputted values not saved while inserting data from html form into sql database (html,php,sql)",
+            "First web application and I need assistance passing info from form to database"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P24",
+          "label": "distinct",
+          "reason": "前者已有 INSERT 但把外部 PHP 文件当文本读取，后者的表单处理分支只查询用户名而缺少 INSERT。",
+          "blind_packet": 3,
+          "question_ids": [
+            19301758,
+            47973288
+          ],
+          "cluster_id": 1618629,
+          "cluster_size": 1050,
+          "pair_ticket": 2157109,
+          "titles": [
+            "I am trying to get some form data with php and put it in my mysql db, not sure what's wrong",
+            "Html Form can't deliver data to database"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P26",
+          "label": "related",
+          "reason": "两题都可在 MySQL 中把分隔列展开为每项一行，A 再把展开后的材料名称连接到材料 ID。",
+          "blind_packet": 2,
+          "question_ids": [
+            3936088,
+            29096162
+          ],
+          "cluster_id": 696675,
+          "cluster_size": 60,
+          "pair_ticket": 912003,
+          "titles": [
+            "MySQL: Split comma separated list into multiple rows",
+            "how to split one row to many based on a comma separate column"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P27",
+          "label": "distinct",
+          "reason": "前者的 UPDATE 有标识符引号和分号位置错误，后者的过程式 mysqli 调用缺少连接参数。",
+          "blind_packet": 3,
+          "question_ids": [
+            21805631,
+            34755116
+          ],
+          "cluster_id": 670964,
+          "cluster_size": 506,
+          "pair_ticket": 860207,
+          "titles": [
+            "PHP - Updating MySQL Database",
+            "Issues with PHP and MYSQL Not Updating Database"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P30",
+          "label": "related",
+          "reason": "两题都能用 ORDER BY 对 WHERE 中的匹配条件排序，前者给各项等权计分，后者优先排列名称命中的行。",
+          "blind_packet": 3,
+          "question_ids": [
+            31924165,
+            55007043
+          ],
+          "cluster_id": 949423,
+          "cluster_size": 63,
+          "pair_ticket": 1356495,
+          "titles": [
+            "Mysql: Order results accrording to the number of matches in a WHERE clause?",
+            "SQL show results for A column first then show results for B column"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P32",
+          "label": "distinct",
+          "reason": "A 要在同一 MySQL 实例中用一个获授权的连接跨库连接两表，B 要跨独立服务器高效筛选数百万日志且希望避开 FEDERATED。",
+          "blind_packet": 2,
+          "question_ids": [
+            8895892,
+            52438417
+          ],
+          "cluster_id": 1183341,
+          "cluster_size": 49,
+          "pair_ticket": 1569707,
+          "titles": [
+            "Connecting multiple database and join query across database in php",
+            "MySQL - How to efficiently query data across two database server without using federate tables"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P35",
+          "label": "distinct",
+          "reason": "A 的 SELECT 将多列括成了一个行值表达式，B 所示单行 VALUES 插入没有这个表达式，所以去掉 SELECT 列表外括号的修法无法复用。",
+          "blind_packet": 2,
+          "question_ids": [
+            22670164,
+            56638626
+          ],
+          "cluster_id": 6429317,
+          "cluster_size": 30,
+          "pair_ticket": 3579727,
+          "titles": [
+            "mysql operand should contain 1 column",
+            "Error code 1241 operand should contain 1 column(s) from insert"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P37",
+          "label": "uncertain",
+          "reason": "一题未给出捕获的异常文本或失败语句，另一题明确在退出 VPN 后于 Open 阶段无法连接远程主机。",
+          "blind_packet": 1,
+          "question_ids": [
+            16877177,
+            41691543
+          ],
+          "cluster_id": 403398,
+          "cluster_size": 191,
+          "pair_ticket": 522167,
+          "titles": [
+            "MySQL and C# connection error",
+            "Unable to connect to any of the specified MySql hosts Remote database"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P39",
+          "label": "related",
+          "reason": "两题都要通过相同的 ALTER TABLE 语句重设自增起点，后者还需要在表为空的 PHP 分支中实际执行该语句。",
+          "blind_packet": 3,
+          "question_ids": [
+            3091838,
+            62600769
+          ],
+          "cluster_id": 1529093,
+          "cluster_size": 68,
+          "pair_ticket": 1896560,
+          "titles": [
+            "MySQL Set AutoIncrement \"Ad Hoc\"",
+            "Where to put the ALTER TABLE tablename AUTO INCREMANT=1 in the code?"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P40",
+          "label": "distinct",
+          "reason": "一题重启后命令行和 Workbench 看到了不同的库，另一题明确是调用了不存在的 mysqli 函数。",
+          "blind_packet": 1,
+          "question_ids": [
+            20654551,
+            55143102
+          ],
+          "cluster_id": 181222,
+          "cluster_size": 150,
+          "pair_ticket": 120089,
+          "titles": [
+            "mysql not recognised by php script",
+            "How to connect to MySQL database in PHP"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P43",
+          "label": "uncertain",
+          "reason": "两题都报 PDO 占位符绑定错误，第二题的参数封装方式可见，第一题缺少负责实际绑定的自定义 execute 实现。",
+          "blind_packet": 1,
+          "question_ids": [
+            34762475,
+            38848115
+          ],
+          "cluster_id": 4380976,
+          "cluster_size": 81,
+          "pair_ticket": 3343065,
+          "titles": [
+            "PDOStatement::execute(): SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens",
+            "MySQL - number of bound variables does not match number of tokens"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P44",
+          "label": "distinct",
+          "reason": "A 已取出数据库结果，问题在于生成的 JavaScript 和图表初始化，B 的循环则用旧读取函数处理 SQL 字符串而没有读取 mysqli 查询结果。",
+          "blind_packet": 2,
+          "question_ids": [
+            30139677,
+            36977437
+          ],
+          "cluster_id": 3722784,
+          "cluster_size": 76,
+          "pair_ticket": 3216115,
+          "titles": [
+            "Fetching data from mysql database in high charts",
+            "Data not loading in HighChart from MYSQL"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P49",
+          "label": "distinct",
+          "reason": "一题要纵向合并同构表并全局排序，另一题要用时间键横向对齐两表的不同列，并保留只出现在单表的时间。",
+          "blind_packet": 1,
+          "question_ids": [
+            12408175,
+            27283369
+          ],
+          "cluster_id": 790963,
+          "cluster_size": 113,
+          "pair_ticket": 999464,
+          "titles": [
+            "mysql two tables with the same structure - want to get one common field ordered by via a union",
+            "SQL Select 1 column from each 2 or more different tables"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P51",
+          "label": "duplicate",
+          "reason": "两题都要按判重字段分组，每组可保留 ID 最大的一行并删除其余行，区别只在于分组字段和是否明确要求保留最新行。",
+          "blind_packet": 3,
+          "question_ids": [
+            6107167,
+            11249200
+          ],
+          "cluster_id": 242073,
+          "cluster_size": 362,
+          "pair_ticket": 202621,
+          "titles": [
+            "MySQL delete duplicate records but keep latest",
+            "Erasing duplicate records from MySQL"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P52",
+          "label": "distinct",
+          "reason": "一题未找到 CentOS 的 MySQL 启动脚本且未证实服务端已运行，另一题的 XAMPP MySQL 已在监听，排查重点是客户端尝试打开的套接字。",
+          "blind_packet": 1,
+          "question_ids": [
+            5661069,
+            15211732
+          ],
+          "cluster_id": 758308,
+          "cluster_size": 180,
+          "pair_ticket": 964904,
+          "titles": [
+            "Missing /var/lib/mysql/mysql.sock file",
+            "mysql running ubuntu 12.04 can't connect"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P53",
+          "label": "duplicate",
+          "reason": "两题都要为当前用户按对话对象合并发送与接收方向，并为每组返回最后一条消息。",
+          "blind_packet": 2,
+          "question_ids": [
+            28152702,
+            65703647
+          ],
+          "cluster_id": 1185935,
+          "cluster_size": 268,
+          "pair_ticket": 1597581,
+          "titles": [
+            "SQL conversation/chat-like output",
+            "Select last message between a sender and a receiver in SQL"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P54",
+          "label": "distinct",
+          "reason": "前者已有 ALTER TABLE 自增选项却在报错语句中附加了逗号和数值，后者把起点误写进了 CREATE TABLE 的列定义。",
+          "blind_packet": 3,
+          "question_ids": [
+            18372099,
+            45419177
+          ],
+          "cluster_id": 1485668,
+          "cluster_size": 52,
+          "pair_ticket": 1886394,
+          "titles": [
+            "Error when enterting this command ALTER TABLE `report` AUTO_INCREMENT = 1",
+            "I'm trying to use auto increment in MySql and it should start with a particular number"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P55",
+          "label": "duplicate",
+          "reason": "两题都要在筛选出的多行记录中跨多个价格列取唯一最低价，可用 SQL 的 MIN 与 LEAST 完成。",
+          "blind_packet": 1,
+          "question_ids": [
+            19347003,
+            25348021
+          ],
+          "cluster_id": 4926247,
+          "cluster_size": 13,
+          "pair_ticket": 3431912,
+          "titles": [
+            "php mysql select lowest value from multiple coloumn",
+            "find min value from database my sql"
+          ],
+          "any_body_truncated": false
+        },
+        {
+          "id": "P57",
+          "label": "distinct",
+          "reason": "前者只需按已知的少数列删除重复行，后者已经遇到手写近千列的限制，核心问题是如何为多张表生成判重列清单。",
+          "blind_packet": 3,
+          "question_ids": [
+            9498351,
+            31831548
+          ],
+          "cluster_id": 242073,
+          "cluster_size": 362,
+          "pair_ticket": 208725,
+          "titles": [
+            "How to delete only duplicate rows?",
+            "How to remove duplicate rows from a mysql table"
+          ],
+          "any_body_truncated": false
+        }
+      ]
+    }
+  }
+}

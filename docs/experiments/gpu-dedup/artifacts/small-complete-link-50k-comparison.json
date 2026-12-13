@@ -1,0 +1,165 @@
+{
+  "uncapped_score_center_first": {
+    "proposals": 38794,
+    "rounds": 81,
+    "merges_without_wait": 1138,
+    "blocked_cached_probe": 5611,
+    "blocked_known_score": 7978,
+    "representative_scores_requested": 16320,
+    "blocked_new_score": 8456,
+    "merges_after_scoring": 2042,
+    "extra_model_pairs_budgeted": 0,
+    "policy": {
+      "seed_threshold": 0.98,
+      "proposal_threshold": 0.97,
+      "merge_threshold": 0.99,
+      "representatives": 2,
+      "score_first": true,
+      "center_first": true,
+      "small_complete_link": false,
+      "probe_budget": null,
+      "round_limit": null
+    },
+    "new_gpu_inferences": 0,
+    "largest_cluster": 51,
+    "multi_question_clusters": 7936,
+    "total_clusters": 36756,
+    "within_cluster_pairs": 28968,
+    "seconds": 0.94,
+    "cohorts": {
+      "community_83": {
+        "pairs": 83,
+        "same_cluster": 20,
+        "gained": [],
+        "lost": []
+      },
+      "community_first_27": {
+        "pairs": 27,
+        "same_cluster": 5,
+        "gained": [],
+        "lost": []
+      },
+      "community_later_32": {
+        "pairs": 32,
+        "same_cluster": 12,
+        "gained": [],
+        "lost": []
+      },
+      "traced_high_score_7": {
+        "pairs": 7,
+        "same_cluster": 2,
+        "gained": [],
+        "lost": []
+      },
+      "pilot_positive_45": {
+        "pairs": 45,
+        "same_cluster": 9,
+        "gained": [],
+        "lost": []
+      },
+      "pilot_negative_55": {
+        "pairs": 55,
+        "same_cluster": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "large_cluster_example_still_merged": true,
+    "large_cluster_example_endpoint_sizes": [
+      51,
+      51
+    ]
+  },
+  "small_complete_link": {
+    "proposals": 38794,
+    "rounds": 62,
+    "small_complete_link_proposals": 16831,
+    "merges_without_wait": 962,
+    "blocked_known_score": 9453,
+    "blocked_cached_probe": 5118,
+    "representative_scores_requested": 18554,
+    "blocked_new_score": 8024,
+    "merges_after_scoring": 1874,
+    "extra_model_pairs_budgeted": 0,
+    "policy": {
+      "seed_threshold": 0.98,
+      "proposal_threshold": 0.97,
+      "merge_threshold": 0.99,
+      "representatives": 2,
+      "score_first": true,
+      "center_first": true,
+      "small_complete_link": true,
+      "probe_budget": null,
+      "round_limit": null
+    },
+    "new_gpu_inferences": 4534,
+    "largest_cluster": 37,
+    "multi_question_clusters": 8040,
+    "total_clusters": 37100,
+    "within_cluster_pairs": 26344,
+    "seconds": 134.563,
+    "cohorts": {
+      "community_83": {
+        "pairs": 83,
+        "same_cluster": 20,
+        "gained": [
+          [
+            3331992,
+            4839905
+          ]
+        ],
+        "lost": [
+          [
+            37901541,
+            40409188
+          ]
+        ]
+      },
+      "community_first_27": {
+        "pairs": 27,
+        "same_cluster": 4,
+        "gained": [],
+        "lost": [
+          [
+            37901541,
+            40409188
+          ]
+        ]
+      },
+      "community_later_32": {
+        "pairs": 32,
+        "same_cluster": 12,
+        "gained": [],
+        "lost": []
+      },
+      "traced_high_score_7": {
+        "pairs": 7,
+        "same_cluster": 1,
+        "gained": [],
+        "lost": [
+          [
+            37901541,
+            40409188
+          ]
+        ]
+      },
+      "pilot_positive_45": {
+        "pairs": 45,
+        "same_cluster": 9,
+        "gained": [],
+        "lost": []
+      },
+      "pilot_negative_55": {
+        "pairs": 55,
+        "same_cluster": 0,
+        "gained": [],
+        "lost": []
+      }
+    },
+    "large_cluster_example_still_merged": false,
+    "large_cluster_example_endpoint_sizes": [
+      8,
+      8
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "run_id": "full-dedup.FnTK1k",
+  "retrieval": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "candidate_pairs_per_question": 2.461800148994606,
+    "lexical_min": 0.5352282941341401,
+    "embedding_min": 0.7333239316940308,
+    "top1_margin": 0.015,
+    "seconds": 260.521
+  },
+  "clustering": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "new_candidate_gpu_inferences": 1530156,
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1140664,
+        "rounds": 674,
+        "small_complete_link_proposals": 360391,
+        "blocked_known_score": 167004,
+        "merges_without_wait": 14368,
+        "representative_scores_requested": 1077790,
+        "merges_after_scoring": 92426,
+        "blocked_new_score": 438984,
+        "blocked_cached_probe": 126462,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null
+        },
+        "new_gpu_inferences": 1075572,
+        "largest_cluster": 506,
+        "multi_question_clusters": 120262,
+        "total_clusters": 331485,
+        "within_cluster_pairs": 2140164,
+        "seconds": 3303.255
+      }
+    },
+    "seconds": 7914.548
+  },
+  "evaluation": {
+    "full_corpus_questions": 625526,
+    "split": "frozen_community_test",
+    "positive_pairs": 1770,
+    "candidate_hits": 354,
+    "final_same_cluster": 266,
+    "final_recall": 0.15028248587570622
+  },
+  "evaluation_cross_counts": {
+    "retrieved_and_same_cluster": 198,
+    "retrieved_and_separate": 156,
+    "not_retrieved_and_same_cluster": 68,
+    "not_retrieved_and_separate": 1348
+  },
+  "community_recall_by_partition": {
+    "development": {
+      "positive_pairs": 6058,
+      "same_cluster": 1007,
+      "recall": 0.16622647738527566,
+      "candidate_hits": 1358
+    },
+    "test": {
+      "positive_pairs": 1770,
+      "same_cluster": 266,
+      "recall": 0.15028248587570622,
+      "candidate_hits": 354
+    },
+    "seen_groups": {
+      "positive_pairs": 5947,
+      "same_cluster": 262,
+      "recall": 0.04405582646712628,
+      "candidate_hits": 195
+    },
+    "all_community": {
+      "positive_pairs": 13775,
+      "same_cluster": 1535,
+      "recall": 0.11143375680580762,
+      "candidate_hits": 1907
+    }
+  },
+  "prior_group_analysis": {
+    "composition": {
+      "occupied_duplicate_groups": 54,
+      "known_community_pairs_in_prior_200": 0,
+      "known_community_pairs_in_prior_200_labeled_positive": 0,
+      "known_community_pairs_in_previously_evaluated_59": 59,
+      "known_community_pairs_previously_seen_exactly": 59,
+      "largest_connected_group_root": 4,
+      "largest_group_positive_pairs": 5812,
+      "largest_group_questions_in_labeled_pairs": 5848,
+      "largest_group_prior_eval_questions": 19,
+      "largest_group_exact_pairs_seen": 11,
+      "largest_group_top_5_endpoints_with_labels_inside_corpus": [
+        [
+          11321491,
+          684
+        ],
+        [
+          60174,
+          541
+        ],
+        [
+          279170,
+          395
+        ],
+        [
+          23446377,
+          271
+        ],
+        [
+          17498216,
+          270
+        ]
+      ],
+      "top_5_group_counts": [
+        [
+          4,
+          5812
+        ],
+        [
+          688549,
+          25
+        ],
+        [
+          3331992,
+          12
+        ],
+        [
+          1310166,
+          9
+        ],
+        [
+          2177543,
+          7
+        ]
+      ]
+    },
+    "results": {
+      "exact_prior_eval": {
+        "positive_pairs": 59,
+        "candidate_hits": 9,
+        "same_cluster": 9,
+        "cluster_recall": 0.15254237288135594
+      },
+      "seen_largest_group": {
+        "positive_pairs": 5812,
+        "candidate_hits": 177,
+        "same_cluster": 242,
+        "cluster_recall": 0.04163799036476256
+      },
+      "seen_other_groups": {
+        "positive_pairs": 135,
+        "candidate_hits": 18,
+        "same_cluster": 20,
+        "cluster_recall": 0.14814814814814814
+      }
+    }
+  }
+}

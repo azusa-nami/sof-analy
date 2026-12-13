@@ -1,0 +1,322 @@
+{
+  "candidate_replay": {
+    "questions": 625526,
+    "fixed_candidate_budget": 1539920,
+    "graph_threshold": 0.97,
+    "neighbor_cap_per_middle": 8,
+    "novel_rank_pool_multiple": 5,
+    "selected_on_development": "0.1-graph_dense",
+    "variants": {
+      "0.05-graph": {
+        "retained": 1462924,
+        "strong_graph_edges": 1101404,
+        "reserved": 76996,
+        "novel_reachable_pairs": 2766897,
+        "community": {
+          "development": {
+            "positive_pairs": 6058,
+            "baseline_hits": 1358,
+            "hits": 1403,
+            "gained": 55,
+            "lost": 10
+          },
+          "test": {
+            "positive_pairs": 1770,
+            "baseline_hits": 354,
+            "hits": 362,
+            "gained": 12,
+            "lost": 4
+          },
+          "seen_groups": {
+            "positive_pairs": 5947,
+            "baseline_hits": 195,
+            "hits": 204,
+            "gained": 13,
+            "lost": 4
+          },
+          "all_community": {
+            "positive_pairs": 13775,
+            "baseline_hits": 1907,
+            "hits": 1969,
+            "gained": 80,
+            "lost": 18
+          },
+          "giant_group": {
+            "positive_pairs": 5812,
+            "baseline_hits": 177,
+            "hits": 186,
+            "gained": 11,
+            "lost": 2
+          }
+        }
+      },
+      "0.05-graph_dense": {
+        "retained": 1462924,
+        "strong_graph_edges": 1101404,
+        "reserved": 76996,
+        "novel_reachable_pairs": 2766897,
+        "community": {
+          "development": {
+            "positive_pairs": 6058,
+            "baseline_hits": 1358,
+            "hits": 1418,
+            "gained": 70,
+            "lost": 10
+          },
+          "test": {
+            "positive_pairs": 1770,
+            "baseline_hits": 354,
+            "hits": 374,
+            "gained": 24,
+            "lost": 4
+          },
+          "seen_groups": {
+            "positive_pairs": 5947,
+            "baseline_hits": 195,
+            "hits": 211,
+            "gained": 20,
+            "lost": 4
+          },
+          "all_community": {
+            "positive_pairs": 13775,
+            "baseline_hits": 1907,
+            "hits": 2003,
+            "gained": 114,
+            "lost": 18
+          },
+          "giant_group": {
+            "positive_pairs": 5812,
+            "baseline_hits": 177,
+            "hits": 195,
+            "gained": 20,
+            "lost": 2
+          }
+        }
+      },
+      "0.1-graph": {
+        "retained": 1385928,
+        "strong_graph_edges": 1058552,
+        "reserved": 153992,
+        "novel_reachable_pairs": 2617172,
+        "community": {
+          "development": {
+            "positive_pairs": 6058,
+            "baseline_hits": 1358,
+            "hits": 1442,
+            "gained": 108,
+            "lost": 24
+          },
+          "test": {
+            "positive_pairs": 1770,
+            "baseline_hits": 354,
+            "hits": 370,
+            "gained": 22,
+            "lost": 6
+          },
+          "seen_groups": {
+            "positive_pairs": 5947,
+            "baseline_hits": 195,
+            "hits": 209,
+            "gained": 19,
+            "lost": 5
+          },
+          "all_community": {
+            "positive_pairs": 13775,
+            "baseline_hits": 1907,
+            "hits": 2021,
+            "gained": 149,
+            "lost": 35
+          },
+          "giant_group": {
+            "positive_pairs": 5812,
+            "baseline_hits": 177,
+            "hits": 190,
+            "gained": 16,
+            "lost": 3
+          }
+        }
+      },
+      "0.1-graph_dense": {
+        "retained": 1385928,
+        "strong_graph_edges": 1058552,
+        "reserved": 153992,
+        "novel_reachable_pairs": 2617172,
+        "community": {
+          "development": {
+            "positive_pairs": 6058,
+            "baseline_hits": 1358,
+            "hits": 1457,
+            "gained": 123,
+            "lost": 24
+          },
+          "test": {
+            "positive_pairs": 1770,
+            "baseline_hits": 354,
+            "hits": 382,
+            "gained": 34,
+            "lost": 6
+          },
+          "seen_groups": {
+            "positive_pairs": 5947,
+            "baseline_hits": 195,
+            "hits": 229,
+            "gained": 39,
+            "lost": 5
+          },
+          "all_community": {
+            "positive_pairs": 13775,
+            "baseline_hits": 1907,
+            "hits": 2068,
+            "gained": 196,
+            "lost": 35
+          },
+          "giant_group": {
+            "positive_pairs": 5812,
+            "baseline_hits": 177,
+            "hits": 210,
+            "gained": 36,
+            "lost": 3
+          }
+        }
+      }
+    },
+    "seconds": 104.799
+  },
+  "baseline_clustering": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "new_candidate_gpu_inferences": 1530156,
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1140664,
+        "rounds": 674,
+        "small_complete_link_proposals": 360391,
+        "blocked_known_score": 167004,
+        "merges_without_wait": 14368,
+        "representative_scores_requested": 1077790,
+        "merges_after_scoring": 92426,
+        "blocked_new_score": 438984,
+        "blocked_cached_probe": 126462,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null
+        },
+        "new_gpu_inferences": 1075572,
+        "largest_cluster": 506,
+        "multi_question_clusters": 120262,
+        "total_clusters": 331485,
+        "within_cluster_pairs": 2140164,
+        "seconds": 3303.255
+      }
+    },
+    "seconds": 7914.548
+  },
+  "two_hop_clustering": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "new_candidate_gpu_inferences": 123325,
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1196811,
+        "rounds": 571,
+        "small_complete_link_proposals": 315376,
+        "merges_without_wait": 12043,
+        "blocked_known_score": 169807,
+        "representative_scores_requested": 973148,
+        "merges_after_scoring": 85164,
+        "blocked_new_score": 402041,
+        "blocked_cached_probe": 184093,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null
+        },
+        "new_gpu_inferences": 590087,
+        "largest_cluster": 390,
+        "multi_question_clusters": 111665,
+        "total_clusters": 343910,
+        "within_cluster_pairs": 2175018,
+        "seconds": 1879.73
+      }
+    },
+    "seconds": 2383.754
+  },
+  "replacement_score_distribution": {
+    "added": {
+      "total": 153992,
+      "at_least_0.97": 138259,
+      "at_least_0.98": 132464,
+      "at_least_0.99": 122173
+    },
+    "removed": {
+      "total": 153992,
+      "at_least_0.97": 82112,
+      "at_least_0.98": 71886,
+      "at_least_0.99": 57543
+    }
+  },
+  "community_same_cluster": {
+    "development": {
+      "positive_pairs": 6058,
+      "baseline_same_cluster": 1007,
+      "same_cluster": 1031,
+      "gained": 268,
+      "lost": 244,
+      "two_hop_candidates_in_gold": 123,
+      "two_hop_proposals_in_gold": 117
+    },
+    "test": {
+      "positive_pairs": 1770,
+      "baseline_same_cluster": 266,
+      "same_cluster": 263,
+      "gained": 70,
+      "lost": 73,
+      "two_hop_candidates_in_gold": 34,
+      "two_hop_proposals_in_gold": 33
+    },
+    "seen_groups": {
+      "positive_pairs": 5947,
+      "baseline_same_cluster": 262,
+      "same_cluster": 262,
+      "gained": 127,
+      "lost": 127,
+      "two_hop_candidates_in_gold": 39,
+      "two_hop_proposals_in_gold": 38
+    },
+    "all_community": {
+      "positive_pairs": 13775,
+      "baseline_same_cluster": 1535,
+      "same_cluster": 1556,
+      "gained": 465,
+      "lost": 444,
+      "two_hop_candidates_in_gold": 196,
+      "two_hop_proposals_in_gold": 188
+    },
+    "giant_group": {
+      "positive_pairs": 5812,
+      "baseline_same_cluster": 242,
+      "same_cluster": 247,
+      "gained": 124,
+      "lost": 119,
+      "two_hop_candidates_in_gold": 36,
+      "two_hop_proposals_in_gold": 35
+    }
+  }
+}

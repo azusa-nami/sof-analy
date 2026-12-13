@@ -1,0 +1,2701 @@
+{
+  "corpus_size": 50000,
+  "community_positive_pairs": [
+    [
+      159255,
+      11904070
+    ],
+    [
+      200200,
+      49101729
+    ],
+    [
+      409286,
+      39552135
+    ],
+    [
+      688549,
+      53998194
+    ],
+    [
+      766809,
+      1987572
+    ],
+    [
+      854128,
+      12818696
+    ],
+    [
+      854128,
+      16119651
+    ],
+    [
+      1691117,
+      34905747
+    ],
+    [
+      1870937,
+      45121257
+    ],
+    [
+      2697438,
+      9492429
+    ],
+    [
+      2862778,
+      11974199
+    ],
+    [
+      3024546,
+      47422695
+    ],
+    [
+      3164505,
+      15622121
+    ],
+    [
+      3164505,
+      20928181
+    ],
+    [
+      3298288,
+      42167758
+    ],
+    [
+      3331992,
+      4839905
+    ],
+    [
+      3331992,
+      43940324
+    ],
+    [
+      3679611,
+      29287288
+    ],
+    [
+      3729835,
+      3741068
+    ],
+    [
+      4073923,
+      45304130
+    ],
+    [
+      4840833,
+      53590344
+    ],
+    [
+      5518673,
+      53208798
+    ],
+    [
+      5525226,
+      53156411
+    ],
+    [
+      6041064,
+      24974024
+    ],
+    [
+      7254049,
+      21116088
+    ],
+    [
+      7256096,
+      15053050
+    ],
+    [
+      8424754,
+      66540198
+    ],
+    [
+      8746917,
+      39846866
+    ],
+    [
+      9337855,
+      11970229
+    ],
+    [
+      10013475,
+      27737077
+    ],
+    [
+      10617894,
+      43482302
+    ],
+    [
+      10706920,
+      13039552
+    ],
+    [
+      10706920,
+      14093958
+    ],
+    [
+      10753066,
+      15319594
+    ],
+    [
+      12754470,
+      61967227
+    ],
+    [
+      12767702,
+      44512286
+    ],
+    [
+      12859942,
+      28636001
+    ],
+    [
+      12859942,
+      38596856
+    ],
+    [
+      12859942,
+      43410356
+    ],
+    [
+      12859942,
+      44172795
+    ],
+    [
+      12859942,
+      45206698
+    ],
+    [
+      12859942,
+      46522608
+    ],
+    [
+      12859942,
+      50136665
+    ],
+    [
+      12859942,
+      53025692
+    ],
+    [
+      12859942,
+      57820268
+    ],
+    [
+      12859942,
+      59781904
+    ],
+    [
+      12859942,
+      59797527
+    ],
+    [
+      12859942,
+      60378474
+    ],
+    [
+      12859942,
+      60420231
+    ],
+    [
+      12859942,
+      60544568
+    ],
+    [
+      12859942,
+      60950470
+    ],
+    [
+      13579810,
+      61030078
+    ],
+    [
+      14736315,
+      40341822
+    ],
+    [
+      15534977,
+      46910565
+    ],
+    [
+      15985837,
+      23422215
+    ],
+    [
+      16245325,
+      21371880
+    ],
+    [
+      16923471,
+      63910382
+    ],
+    [
+      19035492,
+      23616682
+    ],
+    [
+      20176673,
+      35475522
+    ],
+    [
+      20210508,
+      64337645
+    ],
+    [
+      21182407,
+      40774057
+    ],
+    [
+      24214934,
+      40866056
+    ],
+    [
+      26114654,
+      49117748
+    ],
+    [
+      29165259,
+      60673572
+    ],
+    [
+      30290880,
+      67005464
+    ],
+    [
+      32187039,
+      41813724
+    ],
+    [
+      33458979,
+      66652241
+    ],
+    [
+      33527572,
+      44755223
+    ],
+    [
+      33660866,
+      54500466
+    ],
+    [
+      33978520,
+      33978772
+    ],
+    [
+      35172996,
+      43724165
+    ],
+    [
+      37901541,
+      40409188
+    ],
+    [
+      38057743,
+      38061150
+    ],
+    [
+      39463134,
+      60454729
+    ],
+    [
+      39463134,
+      65664797
+    ],
+    [
+      40531678,
+      42145734
+    ],
+    [
+      42214047,
+      64966341
+    ],
+    [
+      49966834,
+      50276519
+    ],
+    [
+      51294268,
+      61244344
+    ],
+    [
+      51294268,
+      62796751
+    ],
+    [
+      52881466,
+      56591644
+    ],
+    [
+      56575274,
+      59293596
+    ],
+    [
+      65464172,
+      67482496
+    ]
+  ],
+  "evaluated_queries": 146,
+  "method": "Query-macro Recall@10 on the entire 83-pair community cohort in the fixed corpus, before score gates.",
+  "dense_ranking_sources": {
+    "previously_cached": 117,
+    "newly_ranked": 29
+  },
+  "results": {
+    "team_bm25_lexical": {
+      "recall_at_10": 0.19863013698630136,
+      "per_query": {
+        "159255": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "200200": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "409286": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "688549": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "766809": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "854128": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "1691117": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "1870937": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "1987572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2697438": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2862778": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3024546": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3164505": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "3298288": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3331992": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "3679611": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3729835": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3741068": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4073923": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "4839905": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4840833": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "5518673": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "5525226": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "6041064": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "7254049": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "7256096": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "8424754": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "8746917": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "9337855": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "9492429": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "10013475": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10617894": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10706920": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "10753066": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11904070": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11970229": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11974199": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12754470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12767702": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12818696": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12859942": {
+          "known_count": 15,
+          "hits": 0
+        },
+        "13039552": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "13579810": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14093958": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14736315": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15053050": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15319594": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15534977": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15622121": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "15985837": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16119651": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "16245325": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "16923471": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "19035492": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "20176673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "20210508": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "20928181": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "21116088": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "21182407": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "21371880": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "23422215": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "23616682": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24214934": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24974024": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "26114654": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "27737077": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "28636001": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "29165259": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "29287288": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "30290880": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "32187039": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33458979": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33527572": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33660866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978520": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978772": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "34905747": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "35172996": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "35475522": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "37901541": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38057743": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38061150": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38596856": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "39463134": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "39552135": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "39846866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40341822": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40409188": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "40531678": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40774057": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40866056": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "41813724": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42145734": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42167758": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42214047": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43410356": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43482302": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43724165": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43940324": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "44172795": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44512286": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44755223": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45121257": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45206698": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45304130": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46522608": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46910565": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "47422695": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49101729": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49117748": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49966834": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50136665": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50276519": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "51294268": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "52881466": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53025692": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53156411": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53208798": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53590344": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53998194": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "54500466": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "56575274": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "56591644": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "57820268": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59293596": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59781904": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59797527": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60378474": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60420231": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60454729": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60544568": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60673572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60950470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61030078": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61244344": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "61967227": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "62796751": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "63910382": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "64337645": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "64966341": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "65464172": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "65664797": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66540198": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "66652241": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "67005464": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "67482496": {
+          "known_count": 1,
+          "hits": 0
+        }
+      }
+    },
+    "qwen_embedding": {
+      "recall_at_10": 0.4808219178082192,
+      "per_query": {
+        "159255": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "200200": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "409286": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "688549": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "766809": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "854128": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "1691117": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "1870937": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "1987572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2697438": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2862778": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3024546": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3164505": {
+          "known_count": 2,
+          "hits": 2
+        },
+        "3298288": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3331992": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "3679611": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3729835": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3741068": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4073923": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "4839905": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "4840833": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "5518673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "5525226": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "6041064": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "7254049": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "7256096": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "8424754": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "8746917": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "9337855": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "9492429": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "10013475": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10617894": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10706920": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "10753066": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11904070": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "11970229": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "11974199": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "12754470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12767702": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "12818696": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12859942": {
+          "known_count": 15,
+          "hits": 3
+        },
+        "13039552": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "13579810": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14093958": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14736315": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15053050": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15319594": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15534977": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15622121": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "15985837": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16119651": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "16245325": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16923471": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "19035492": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "20176673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "20210508": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "20928181": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "21116088": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "21182407": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "21371880": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "23422215": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "23616682": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24214934": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24974024": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "26114654": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "27737077": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "28636001": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "29165259": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "29287288": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "30290880": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "32187039": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "33458979": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33527572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "33660866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978520": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978772": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "34905747": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "35172996": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "35475522": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "37901541": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38057743": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38061150": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38596856": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "39463134": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "39552135": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "39846866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40341822": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40409188": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "40531678": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40774057": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40866056": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "41813724": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "42145734": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42167758": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "42214047": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "43410356": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43482302": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43724165": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43940324": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44172795": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44512286": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "44755223": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45121257": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "45206698": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45304130": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46522608": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46910565": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "47422695": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49101729": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49117748": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49966834": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50136665": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50276519": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "51294268": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "52881466": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53025692": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53156411": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53208798": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53590344": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53998194": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "54500466": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "56575274": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "56591644": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "57820268": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59293596": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "59781904": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59797527": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60378474": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60420231": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60454729": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60544568": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60673572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60950470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61030078": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61244344": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "61967227": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "62796751": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "63910382": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "64337645": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "64966341": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "65464172": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "65664797": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66540198": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66652241": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "67005464": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "67482496": {
+          "known_count": 1,
+          "hits": 0
+        }
+      }
+    },
+    "quota_3_to_1": {
+      "recall_at_10": 0.38744292237442923,
+      "per_query": {
+        "159255": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "200200": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "409286": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "688549": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "766809": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "854128": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "1691117": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "1870937": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "1987572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2697438": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2862778": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3024546": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3164505": {
+          "known_count": 2,
+          "hits": 2
+        },
+        "3298288": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3331992": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "3679611": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3729835": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3741068": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4073923": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "4839905": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4840833": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "5518673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "5525226": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "6041064": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "7254049": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "7256096": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "8424754": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "8746917": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "9337855": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "9492429": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "10013475": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10617894": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10706920": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "10753066": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11904070": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11970229": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "11974199": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "12754470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12767702": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12818696": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12859942": {
+          "known_count": 15,
+          "hits": 1
+        },
+        "13039552": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "13579810": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14093958": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14736315": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15053050": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15319594": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15534977": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15622121": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "15985837": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16119651": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "16245325": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16923471": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "19035492": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "20176673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "20210508": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "20928181": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "21116088": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "21182407": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "21371880": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "23422215": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "23616682": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24214934": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24974024": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "26114654": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "27737077": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "28636001": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "29165259": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "29287288": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "30290880": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "32187039": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "33458979": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33527572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "33660866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978520": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978772": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "34905747": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "35172996": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "35475522": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "37901541": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38057743": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38061150": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38596856": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "39463134": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "39552135": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "39846866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40341822": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40409188": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "40531678": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40774057": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40866056": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "41813724": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42145734": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42167758": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "42214047": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "43410356": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43482302": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43724165": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43940324": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "44172795": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44512286": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44755223": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45121257": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45206698": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45304130": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46522608": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46910565": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "47422695": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49101729": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49117748": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49966834": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50136665": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50276519": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "51294268": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "52881466": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53025692": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53156411": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53208798": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53590344": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53998194": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "54500466": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "56575274": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "56591644": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "57820268": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59293596": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "59781904": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59797527": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60378474": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60420231": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60454729": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60544568": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60673572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60950470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61030078": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61244344": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "61967227": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "62796751": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "63910382": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "64337645": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "64966341": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "65464172": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "65664797": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66540198": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66652241": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "67005464": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "67482496": {
+          "known_count": 1,
+          "hits": 0
+        }
+      }
+    },
+    "quota_1_to_1": {
+      "recall_at_10": 0.45,
+      "per_query": {
+        "159255": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "200200": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "409286": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "688549": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "766809": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "854128": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "1691117": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "1870937": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "1987572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2697438": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "2862778": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3024546": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3164505": {
+          "known_count": 2,
+          "hits": 2
+        },
+        "3298288": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3331992": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "3679611": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "3729835": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "3741068": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4073923": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "4839905": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "4840833": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "5518673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "5525226": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "6041064": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "7254049": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "7256096": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "8424754": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "8746917": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "9337855": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "9492429": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "10013475": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10617894": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "10706920": {
+          "known_count": 2,
+          "hits": 0
+        },
+        "10753066": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "11904070": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "11970229": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "11974199": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "12754470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12767702": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "12818696": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "12859942": {
+          "known_count": 15,
+          "hits": 3
+        },
+        "13039552": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "13579810": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14093958": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "14736315": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15053050": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15319594": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15534977": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "15622121": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "15985837": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16119651": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "16245325": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "16923471": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "19035492": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "20176673": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "20210508": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "20928181": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "21116088": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "21182407": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "21371880": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "23422215": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "23616682": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24214934": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "24974024": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "26114654": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "27737077": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "28636001": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "29165259": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "29287288": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "30290880": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "32187039": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "33458979": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33527572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "33660866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978520": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "33978772": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "34905747": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "35172996": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "35475522": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "37901541": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38057743": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38061150": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "38596856": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "39463134": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "39552135": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "39846866": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40341822": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40409188": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "40531678": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40774057": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "40866056": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "41813724": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42145734": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "42167758": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "42214047": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "43410356": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43482302": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43724165": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "43940324": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "44172795": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "44512286": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "44755223": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45121257": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "45206698": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "45304130": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46522608": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "46910565": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "47422695": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49101729": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49117748": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "49966834": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50136665": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "50276519": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "51294268": {
+          "known_count": 2,
+          "hits": 1
+        },
+        "52881466": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53025692": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53156411": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53208798": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "53590344": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "53998194": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "54500466": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "56575274": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "56591644": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "57820268": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59293596": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "59781904": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "59797527": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60378474": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60420231": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60454729": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60544568": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "60673572": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "60950470": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61030078": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "61244344": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "61967227": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "62796751": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "63910382": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "64337645": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "64966341": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "65464172": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "65664797": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66540198": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "66652241": {
+          "known_count": 1,
+          "hits": 0
+        },
+        "67005464": {
+          "known_count": 1,
+          "hits": 1
+        },
+        "67482496": {
+          "known_count": 1,
+          "hits": 0
+        }
+      }
+    }
+  }
+}

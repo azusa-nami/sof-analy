@@ -1,0 +1,242 @@
+{
+  "baseline_run": "median-representatives.jTYLIH",
+  "baseline": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "new_candidate_gpu_inferences": 0,
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1196811,
+        "rounds": 919,
+        "small_complete_link_proposals": 309689,
+        "merges_without_wait": 14314,
+        "blocked_known_score": 180593,
+        "representative_scores_requested": 917323,
+        "merges_after_scoring": 90639,
+        "blocked_new_score": 379327,
+        "blocked_cached_probe": 156485,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null,
+          "representative_selection": "median"
+        },
+        "new_gpu_inferences": 406603,
+        "largest_cluster": 1050,
+        "multi_question_clusters": 106448,
+        "total_clusters": 336164,
+        "within_cluster_pairs": 4156355,
+        "seconds": 1510.973
+      }
+    },
+    "seconds": 1532.6
+  },
+  "long_context": {
+    "questions": 625526,
+    "candidate_pairs": 1542494,
+    "new_candidate_gpu_inferences": 154249,
+    "reranker": {
+      "model": "qwen3-reranker06b",
+      "prompt": "Decide whether both Stack Overflow questions ask for the same technical task. Answer yes if one concrete solution would solve both questions under their stated constraints. Shared terms or technology alone are insufficient.",
+      "body_chars": 6000,
+      "question_tokens": 1024,
+      "pair_tokens": 2304
+    },
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1309972,
+        "rounds": 900,
+        "small_complete_link_proposals": 288160,
+        "merges_without_wait": 15598,
+        "blocked_known_score": 124213,
+        "representative_scores_requested": 1044834,
+        "blocked_new_score": 418879,
+        "merges_after_scoring": 109777,
+        "blocked_cached_probe": 191935,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null,
+          "representative_selection": "median"
+        },
+        "new_gpu_inferences": 1044834,
+        "largest_cluster": 888,
+        "multi_question_clusters": 102237,
+        "total_clusters": 306135,
+        "within_cluster_pairs": 7651286,
+        "seconds": 8509.667
+      }
+    },
+    "seconds": 10372.558
+  },
+  "direct_scores": {
+    "questions": 625526,
+    "candidate_pairs": 1388245,
+    "new_candidate_gpu_inferences": 1388245,
+    "reranker": {
+      "model": "qwen3-reranker06b",
+      "prompt": "Decide whether both Stack Overflow questions ask for the same technical task. Answer yes if one concrete solution would solve both questions under their stated constraints. Shared terms or technology alone are insufficient.",
+      "body_chars": 6000,
+      "question_tokens": 1024,
+      "pair_tokens": 2304
+    },
+    "seconds": 11723.616
+  },
+  "retrieval": {
+    "questions": 625526,
+    "candidate_pairs": 1542494,
+    "candidate_pairs_per_question": 2.465915085863737,
+    "lexical_min": 0.5352282941341401,
+    "embedding_min": 0.7333239316940308,
+    "top1_margin": 0.015,
+    "seconds": 281.777
+  },
+  "candidate_evaluation": {
+    "questions": 625526,
+    "fixed_candidate_budget": 1542494,
+    "graph_threshold": 0.97,
+    "neighbor_cap_per_middle": 8,
+    "novel_rank_pool_multiple": 5,
+    "selected": "0.1-graph_dense",
+    "selected_on_development": null,
+    "variants": {
+      "0.1-graph_dense": {
+        "retained": 1388245,
+        "strong_graph_edges": 1164381,
+        "reserved": 154249,
+        "novel_reachable_pairs": 2927257,
+        "community": {
+          "development": {
+            "positive_pairs": 6058,
+            "baseline_hits": 1356,
+            "hits": 1454,
+            "gained": 120,
+            "lost": 22
+          },
+          "test": {
+            "positive_pairs": 1770,
+            "baseline_hits": 359,
+            "hits": 389,
+            "gained": 35,
+            "lost": 5
+          },
+          "seen_groups": {
+            "positive_pairs": 5947,
+            "baseline_hits": 189,
+            "hits": 217,
+            "gained": 35,
+            "lost": 7
+          },
+          "all_community": {
+            "positive_pairs": 13775,
+            "baseline_hits": 1904,
+            "hits": 2060,
+            "gained": 190,
+            "lost": 34
+          },
+          "giant_group": {
+            "positive_pairs": 5812,
+            "baseline_hits": 171,
+            "hits": 197,
+            "gained": 31,
+            "lost": 5
+          }
+        }
+      }
+    },
+    "seconds": 84.105
+  },
+  "community_same_cluster": {
+    "development": {
+      "positive_pairs": 6058,
+      "baseline_same_cluster": 1202,
+      "same_cluster": 1437,
+      "gained": 572,
+      "lost": 337
+    },
+    "test": {
+      "positive_pairs": 1770,
+      "baseline_same_cluster": 333,
+      "same_cluster": 404,
+      "gained": 149,
+      "lost": 78
+    },
+    "seen_groups": {
+      "positive_pairs": 5947,
+      "baseline_same_cluster": 370,
+      "same_cluster": 480,
+      "gained": 279,
+      "lost": 169
+    },
+    "all_community": {
+      "positive_pairs": 13775,
+      "baseline_same_cluster": 1905,
+      "same_cluster": 2321,
+      "gained": 1000,
+      "lost": 584
+    },
+    "giant_group": {
+      "positive_pairs": 5812,
+      "baseline_same_cluster": 344,
+      "same_cluster": 452,
+      "gained": 270,
+      "lost": 162
+    }
+  },
+  "embedding_settings": {
+    "documents": {
+      "questions": 625526,
+      "cached": 0,
+      "dimensions": 4096,
+      "max_tokens": 1024,
+      "body_chars": 4000,
+      "seconds": 17374.762
+    },
+    "queries": {
+      "questions": 625526,
+      "cached": 0,
+      "dimensions": 4096,
+      "max_tokens": 1024,
+      "body_chars": 4000,
+      "seconds": 18569.716
+    }
+  },
+  "large_clusters": {
+    "baseline": {
+      "50": {
+        "clusters_at_least_size": 414,
+        "within_cluster_pairs": 3021847
+      },
+      "100": {
+        "clusters_at_least_size": 115,
+        "within_cluster_pairs": 2320531
+      }
+    },
+    "long_context": {
+      "50": {
+        "clusters_at_least_size": 552,
+        "within_cluster_pairs": 6373731
+      },
+      "100": {
+        "clusters_at_least_size": 205,
+        "within_cluster_pairs": 5581338
+      }
+    }
+  }
+}

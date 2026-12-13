@@ -1,0 +1,148 @@
+{
+  "candidate_source": "two-hop.eRRB5i",
+  "sample_cap": 32,
+  "boundary": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "new_candidate_gpu_inferences": 123325,
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1196811,
+        "rounds": 571,
+        "small_complete_link_proposals": 315376,
+        "merges_without_wait": 12043,
+        "blocked_known_score": 169807,
+        "representative_scores_requested": 973148,
+        "merges_after_scoring": 85164,
+        "blocked_new_score": 402041,
+        "blocked_cached_probe": 184093,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null
+        },
+        "new_gpu_inferences": 590087,
+        "largest_cluster": 390,
+        "multi_question_clusters": 111665,
+        "total_clusters": 343910,
+        "within_cluster_pairs": 2175018,
+        "seconds": 1879.73
+      }
+    },
+    "seconds": 2383.754
+  },
+  "median": {
+    "questions": 625526,
+    "candidate_pairs": 1539920,
+    "new_candidate_gpu_inferences": 0,
+    "common_warmup": null,
+    "results": {
+      "score_first": {
+        "proposals": 1196811,
+        "rounds": 919,
+        "small_complete_link_proposals": 309689,
+        "merges_without_wait": 14314,
+        "blocked_known_score": 180593,
+        "representative_scores_requested": 917323,
+        "merges_after_scoring": 90639,
+        "blocked_new_score": 379327,
+        "blocked_cached_probe": 156485,
+        "extra_model_pairs_budgeted": 0,
+        "policy": {
+          "seed_threshold": 0.98,
+          "proposal_threshold": 0.97,
+          "merge_threshold": 0.99,
+          "representatives": 2,
+          "score_first": true,
+          "center_first": true,
+          "small_complete_link": true,
+          "probe_budget": null,
+          "round_limit": null,
+          "representative_selection": "median"
+        },
+        "new_gpu_inferences": 406603,
+        "largest_cluster": 1050,
+        "multi_question_clusters": 106448,
+        "total_clusters": 336164,
+        "within_cluster_pairs": 4156355,
+        "seconds": 1510.973
+      }
+    },
+    "seconds": 1532.6
+  },
+  "community_same_cluster": {
+    "development": {
+      "positive_pairs": 6058,
+      "boundary_same_cluster": 1031,
+      "median_same_cluster": 1202,
+      "gained": 306,
+      "lost": 135
+    },
+    "test": {
+      "positive_pairs": 1770,
+      "boundary_same_cluster": 263,
+      "median_same_cluster": 333,
+      "gained": 94,
+      "lost": 24
+    },
+    "seen_groups": {
+      "positive_pairs": 5947,
+      "boundary_same_cluster": 262,
+      "median_same_cluster": 370,
+      "gained": 197,
+      "lost": 89
+    },
+    "all_community": {
+      "positive_pairs": 13775,
+      "boundary_same_cluster": 1556,
+      "median_same_cluster": 1905,
+      "gained": 597,
+      "lost": 248
+    },
+    "giant_group": {
+      "positive_pairs": 5812,
+      "boundary_same_cluster": 247,
+      "median_same_cluster": 344,
+      "gained": 185,
+      "lost": 88
+    }
+  },
+  "large_clusters": {
+    "boundary": {
+      "size_at_least_25": {
+        "clusters": 902,
+        "within_cluster_pairs": 1453580
+      },
+      "size_at_least_50": {
+        "clusters": 238,
+        "within_cluster_pairs": 1090742
+      },
+      "size_at_least_100": {
+        "clusters": 48,
+        "within_cluster_pairs": 665419
+      }
+    },
+    "median": {
+      "size_at_least_25": {
+        "clusters": 1193,
+        "within_cluster_pairs": 3476488
+      },
+      "size_at_least_50": {
+        "clusters": 414,
+        "within_cluster_pairs": 3021847
+      },
+      "size_at_least_100": {
+        "clusters": 115,
+        "within_cluster_pairs": 2320531
+      }
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "run": "full-dedup.FnTK1k",
+  "n_questions": 625526,
+  "within_cluster_pair_population": 2140164,
+  "sampling": "Uniform without replacement over all unordered pairs in final clusters.",
+  "seed": 481206,
+  "review": "Three model reviewers, each assigned a disjoint set of ten pairs, with no independent review. Nearby concrete tasks with the same substantive approach count as duplicates.",
+  "sample_size": 30,
+  "distinct_sampled_clusters": 29,
+  "counts": {
+    "duplicate": 12,
+    "distinct": 18,
+    "uncertain": 0
+  },
+  "confirmed_false_merge_rate": 0.6,
+  "false_merge_rate_if_all_uncertain_are_false_merges": 0.6,
+  "confirmed_false_merge_rate_wilson_95": [
+    0.42320360253322475,
+    0.7540937188319815
+  ],
+  "results": [
+    {
+      "sample_id": "A01",
+      "question_ids": [
+        12175597,
+        63454496
+      ],
+      "cluster_id": 802437,
+      "cluster_size": 9,
+      "titles": [
+        "Use one query instead of two",
+        "Merge mysql queries"
+      ],
+      "label": "distinct",
+      "reason": "一题要按不同 ruota 分组各取近期数据和前 20 名，另一题要把同一对象的三个筛选口径汇总成三列。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A02",
+      "question_ids": [
+        29414541,
+        37253889
+      ],
+      "cluster_id": 4194991,
+      "cluster_size": 152,
+      "titles": [
+        "Connecting Android app to my database?",
+        "android error in recieving data from android to web"
+      ],
+      "label": "distinct",
+      "reason": "一题排查模拟器发请求且坐标变量写错，另一题的 PHP 处理器有语法错误，预处理的 INSERT 也缺占位符。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A03",
+      "question_ids": [
+        39420079,
+        57894791
+      ],
+      "cluster_id": 29310117,
+      "cluster_size": 45,
+      "titles": [
+        "Django 1.9 | makemigrations on production server fails",
+        "Table 'auth_user' already exits , when I try to migrate new tables to my local mysql database"
+      ],
+      "label": "distinct",
+      "reason": "一题的表单导入时查询了尚未创建的表，另一题迁移执行建表时遇到已经存在的 auth_user。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A04",
+      "question_ids": [
+        15786884,
+        28530846
+      ],
+      "cluster_id": 2125251,
+      "cluster_size": 76,
+      "titles": [
+        "Login pages in php Mysql",
+        "MySQL/PHP login-error"
+      ],
+      "label": "distinct",
+      "reason": "一题的表单字段名与 PHP 读取项不匹配，并把赋值当条件，另一题构造查询时缺少 PHP 字符串拼接运算符。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A05",
+      "question_ids": [
+        15985208,
+        37250793
+      ],
+      "cluster_id": 6010300,
+      "cluster_size": 60,
+      "titles": [
+        "MySQL JDBC connector not found in jar file",
+        "Getting exception on running a jar- \"Exception in thread \"main\" java.lang.ClassNotFoundException: com.mysql.jdbc.Driver\""
+      ],
+      "label": "duplicate",
+      "reason": "两题都在 Eclipse 中能用 MySQL JDBC 驱动，打包后的 JAR 缺少运行时驱动依赖。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A06",
+      "question_ids": [
+        36743282,
+        55386953
+      ],
+      "cluster_id": 1419452,
+      "cluster_size": 80,
+      "titles": [
+        "Multiple PHP ```for``` loops for MySQL Update",
+        "updating multiple rows in one sql query"
+      ],
+      "label": "distinct",
+      "reason": "一题要让两份列表的 ID 和值按位置配对，另一题已经能逐行更新，希望一次给多个客户写相同的值。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A07",
+      "question_ids": [
+        23264405,
+        39292989
+      ],
+      "cluster_id": 286148,
+      "cluster_size": 163,
+      "titles": [
+        "php and mysql database turkish character",
+        "UTF-8 encoding issue with turkish characters in php, ajax, json, jquery ,mysql"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要让土耳其字符在 MySQL、PHP 和浏览器间正确传递，核心是统一存储、连接和输出编码。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A08",
+      "question_ids": [
+        28811519,
+        42542118
+      ],
+      "cluster_id": 276121,
+      "cluster_size": 219,
+      "titles": [
+        "When I tried to Create a table in MySql 5.0,it was Showing error 1064.What does it mean?How Can I resolve those error?",
+        "SQL syntax error MySQL"
+      ],
+      "label": "distinct",
+      "reason": "一题的 VARCHAR 缺少长度，另一题照搬 Oracle 的列约束和 VARCHAR2 写法遇到 MySQL 方言差异。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A09",
+      "question_ids": [
+        9469844,
+        20304081
+      ],
+      "cluster_id": 7731376,
+      "cluster_size": 9,
+      "titles": [
+        "Using XHR progress events to monitor a MySQL query",
+        "PHP Ajax jQuery UI Progressbar for Long Running MySQL operation"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要用 AJAX 展示正在执行的 PHP 长任务进度，需要服务端发布进度并让前端读取。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A10",
+      "question_ids": [
+        38548876,
+        42460270
+      ],
+      "cluster_id": 1861686,
+      "cluster_size": 120,
+      "titles": [
+        "An error occured SQLSTATE[HY093]: Invalid parameter number: parameter was not defined",
+        "Warning: PDOStatement::execute(): SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in ... error"
+      ],
+      "label": "duplicate",
+      "reason": "两题的 PDO INSERT 都因绑定参数和 SQL 占位符不匹配报 HY093，核心是逐一对齐绑定。",
+      "review_batch": 1
+    },
+    {
+      "sample_id": "A11",
+      "question_ids": [
+        11279108,
+        17118427
+      ],
+      "cluster_id": 3147720,
+      "cluster_size": 32,
+      "titles": [
+        "mySQL - Compare Table Rows",
+        "Need help optimizing mysql query comparing two tables"
+      ],
+      "label": "distinct",
+      "reason": "一题需要找出指定时间快照中不存在的行，另一题要加快查出两个大表都包含的电话号码。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A12",
+      "question_ids": [
+        15299071,
+        51979074
+      ],
+      "cluster_id": 511361,
+      "cluster_size": 49,
+      "titles": [
+        "How to cascade deletion of parent table rows",
+        "on delete cascade sql not working"
+      ],
+      "label": "distinct",
+      "reason": "一题的外键 DDL 缺少逗号，表还建不起来。另一题已经有级联外键，在实际删除时却没有触发级联。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A13",
+      "question_ids": [
+        17262400,
+        24180949
+      ],
+      "cluster_id": 3379286,
+      "cluster_size": 99,
+      "titles": [
+        "PHP Form submit with arrays as rows",
+        "PHP insert the array values into mysql"
+      ],
+      "label": "distinct",
+      "reason": "一题要正确提交并配对多层表单字段，每个客户服务组合插入一行。另一题要把生成的一组随机数展开到单行的多个字段。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A14",
+      "question_ids": [
+        2386255,
+        19636318
+      ],
+      "cluster_id": 790963,
+      "cluster_size": 104,
+      "titles": [
+        "Timeline from 2 related tables",
+        "MySQL: Find \"last modified\" date from two tables"
+      ],
+      "label": "distinct",
+      "reason": "一题把帖子和回复作为独立事件混排，另一题按创建和最新评论中的较晚时间排序，每个父记录只显示一次。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A15",
+      "question_ids": [
+        42507946,
+        46997901
+      ],
+      "cluster_id": 42507946,
+      "cluster_size": 3,
+      "titles": [
+        "How i can retrieve data of a individual by s_no",
+        "how to retrieve data of a particular row from the database"
+      ],
+      "label": "duplicate",
+      "reason": "两题都需要点击列表中某条记录后把唯一的 s_no 传给详情页，再按该值查询和展示单条记录。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A16",
+      "question_ids": [
+        29240144,
+        55776234
+      ],
+      "cluster_id": 5562033,
+      "cluster_size": 53,
+      "titles": [
+        "Error 1452: Cannot add or update child row",
+        "MySQL Error 1452: Cannot add or update a child row"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在导入或插入子表时遇到 MySQL 1452，核心都是核对报错外键对应的父记录及写入顺序。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A17",
+      "question_ids": [
+        11580511,
+        18013723
+      ],
+      "cluster_id": 1118156,
+      "cluster_size": 75,
+      "titles": [
+        "On inserting BLOB data from php to MySQL, I can't see the accurate data type",
+        "How to insert an image into mysql table?"
+      ],
+      "label": "distinct",
+      "reason": "一题仍需读取上传图片并写进 BLOB 列，另一题已经有二进制写入代码，要排查 MIME 类型为何只存成 im。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A18",
+      "question_ids": [
+        5182409,
+        41765068
+      ],
+      "cluster_id": 2649134,
+      "cluster_size": 46,
+      "titles": [
+        "SQL Query refusing to pay attention to order clause",
+        "mysql `order by` result incorrect"
+      ],
+      "label": "duplicate",
+      "reason": "两题都把 ORDER BY 放在 UNION 的分支里却想排序合并后的结果，核心都是把排序放到整个 UNION 之后。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A19",
+      "question_ids": [
+        10492618,
+        46926862
+      ],
+      "cluster_id": 1862809,
+      "cluster_size": 55,
+      "titles": [
+        "PHP NOW() Error",
+        "MySQL NOW() Syntax error"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在 PHP 拼接 INSERT 时遇到 NOW() 的引号问题，核心都是把它保留为 SQL 函数表达式送给 MySQL。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A20",
+      "question_ids": [
+        33916177,
+        59229026
+      ],
+      "cluster_id": 1390607,
+      "cluster_size": 108,
+      "titles": [
+        "Going from php mysql_* to mysqli",
+        "How to convert PHP mysql to mysqli in object-oriented coding?"
+      ],
+      "label": "distinct",
+      "reason": "一题需要 mysqli 下按行号和列名读取查询结果的替代方法，另一题需要修复面向对象封装的数据库连接和连接属性。",
+      "review_batch": 2
+    },
+    {
+      "sample_id": "A21",
+      "question_ids": [
+        43468435,
+        47614103
+      ],
+      "cluster_id": 7604634,
+      "cluster_size": 35,
+      "titles": [
+        "I require help to fill this custom library spinner with items from programmatic string array",
+        "Android populating spinners from mysql JSON data"
+      ],
+      "label": "distinct",
+      "reason": "一题的单个自定义下拉框已有数组却不显示，另一题的第一个下拉框正常，需要按省份联动加载城市。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A22",
+      "question_ids": [
+        13978278,
+        16088550
+      ],
+      "cluster_id": 704176,
+      "cluster_size": 67,
+      "titles": [
+        "check room availability with date range",
+        "SQL - Check Availability"
+      ],
+      "label": "distinct",
+      "reason": "一题从逐日预订状态排除区间内有占用的房间，另一题要返回起止日期区间互相重叠的价目记录。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A23",
+      "question_ids": [
+        28999097,
+        37040631
+      ],
+      "cluster_id": 13693930,
+      "cluster_size": 8,
+      "titles": [
+        "Displaying the row count from mysql into a textview in android",
+        "Fetch SUM from MySQl database using PHP and then print it in android textview"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要把 PHP 查询到的单个 MySQL 聚合值传到 Android 的 TextView，聚合函数仅有 COUNT 与 SUM 的差别。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A24",
+      "question_ids": [
+        2632603,
+        23860910
+      ],
+      "cluster_id": 405442,
+      "cluster_size": 84,
+      "titles": [
+        "Connecting to external MySQL DB from a web server not running MySQL",
+        "Connect to server database from localhost"
+      ],
+      "label": "distinct",
+      "reason": "一题的 IIS 上 PHP 没有 MySQL 客户端扩展，另一题已经能连到远程服务，报错是来源 IP 无连接权限。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A25",
+      "question_ids": [
+        5873378,
+        32253041
+      ],
+      "cluster_id": 4980970,
+      "cluster_size": 52,
+      "titles": [
+        "PHP store values to MySQL database from dropdown list",
+        "All Form fields Data inserted except select dropdown field array in mysql database"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要把 HTML 下拉框选中的值经 POST 交给 PHP 存入 MySQL，第二题多了 jQuery 表单序列化。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A26",
+      "question_ids": [
+        7849657,
+        11172416
+      ],
+      "cluster_id": 1653566,
+      "cluster_size": 35,
+      "titles": [
+        "php while mysql_fetch_array inside while",
+        "PHP Nested While loop not working with mysql_fetch_assoc"
+      ],
+      "label": "duplicate",
+      "reason": "两题都把同一个 MySQL 查询结果游标放在内层循环，第一次遍历耗尽后，需要重置游标或先缓存结果。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A27",
+      "question_ids": [
+        4275375,
+        40141748
+      ],
+      "cluster_id": 1680231,
+      "cluster_size": 16,
+      "titles": [
+        "Auto-delete messages in MySQL database",
+        "Auto-delete database entry after user defined time?"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要按到期时间自动删除 MySQL 记录，一个用固定时长，另一个由用户选择时长。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A28",
+      "question_ids": [
+        30913432,
+        59603137
+      ],
+      "cluster_id": 2317746,
+      "cluster_size": 506,
+      "titles": [
+        "I am not able to save my form data to mysql database using PHP",
+        "Data not stored in database"
+      ],
+      "label": "distinct",
+      "reason": "一题处理同页注册和条件校验，另一题已经跳转确认页，且表单折扣字段名与 PHP 读取的键不一致。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A29",
+      "question_ids": [
+        30468733,
+        33454545
+      ],
+      "cluster_id": 3743007,
+      "cluster_size": 52,
+      "titles": [
+        "MYSQL rows show as JSON using php",
+        "Convert MySQL Query into JSON using PHP"
+      ],
+      "label": "distinct",
+      "reason": "一题问如何将查询结果封装成 JSON，另一题已生成 JSON，需要修正 SQL 多表联接造成的日期缺失和重复汇总。",
+      "review_batch": 3
+    },
+    {
+      "sample_id": "A30",
+      "question_ids": [
+        37531651,
+        47051443
+      ],
+      "cluster_id": 2317746,
+      "cluster_size": 506,
+      "titles": [
+        "Getting a syntax error while trying to insert data into database using PHP",
+        "Insert query not inserting in database"
+      ],
+      "label": "distinct",
+      "reason": "一题的 INSERT 在表名 cross 处触发语法错误，另一题是按订单 ID 更新已有行，提交表单未携带该 ID。",
+      "review_batch": 3
+    }
+  ]
+}

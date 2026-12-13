@@ -1,0 +1,979 @@
+{
+  "scheme": "Team BM25 + lexical complete linkage with 25000 extra pair scores",
+  "questions": 50000,
+  "historical_reproduction": "Sample SHA256, pruning counts, clustering threshold and complete-link statistics matched the historical report.",
+  "community_recall": {
+    "first_27": {
+      "total": 27,
+      "retrieved": 14,
+      "same_cluster": 3,
+      "retrieval_recall": 0.5185185185185185,
+      "cluster_recall": 0.1111111111111111,
+      "retrieved_pairs": [
+        [
+          2697438,
+          9492429
+        ],
+        [
+          3164505,
+          20928181
+        ],
+        [
+          3331992,
+          43940324
+        ],
+        [
+          10617894,
+          43482302
+        ],
+        [
+          12767702,
+          44512286
+        ],
+        [
+          12859942,
+          60950470
+        ],
+        [
+          14736315,
+          40341822
+        ],
+        [
+          15534977,
+          46910565
+        ],
+        [
+          16923471,
+          63910382
+        ],
+        [
+          19035492,
+          23616682
+        ],
+        [
+          29165259,
+          60673572
+        ],
+        [
+          33978520,
+          33978772
+        ],
+        [
+          37901541,
+          40409188
+        ],
+        [
+          51294268,
+          61244344
+        ]
+      ],
+      "merged_pairs": [
+        [
+          2697438,
+          9492429
+        ],
+        [
+          16923471,
+          63910382
+        ],
+        [
+          37901541,
+          40409188
+        ]
+      ]
+    },
+    "later_32": {
+      "total": 32,
+      "retrieved": 14,
+      "same_cluster": 3,
+      "retrieval_recall": 0.4375,
+      "cluster_recall": 0.09375,
+      "retrieved_pairs": [
+        [
+          766809,
+          1987572
+        ],
+        [
+          1691117,
+          34905747
+        ],
+        [
+          3729835,
+          3741068
+        ],
+        [
+          6041064,
+          24974024
+        ],
+        [
+          7254049,
+          21116088
+        ],
+        [
+          7256096,
+          15053050
+        ],
+        [
+          8424754,
+          66540198
+        ],
+        [
+          15985837,
+          23422215
+        ],
+        [
+          20176673,
+          35475522
+        ],
+        [
+          20210508,
+          64337645
+        ],
+        [
+          33458979,
+          66652241
+        ],
+        [
+          38057743,
+          38061150
+        ],
+        [
+          52881466,
+          56591644
+        ],
+        [
+          56575274,
+          59293596
+        ]
+      ],
+      "merged_pairs": [
+        [
+          766809,
+          1987572
+        ],
+        [
+          20176673,
+          35475522
+        ],
+        [
+          20210508,
+          64337645
+        ]
+      ]
+    },
+    "combined_59": {
+      "total": 59,
+      "retrieved": 28,
+      "same_cluster": 6,
+      "retrieval_recall": 0.4745762711864407,
+      "cluster_recall": 0.1016949152542373,
+      "retrieved_pairs": [
+        [
+          766809,
+          1987572
+        ],
+        [
+          1691117,
+          34905747
+        ],
+        [
+          2697438,
+          9492429
+        ],
+        [
+          3164505,
+          20928181
+        ],
+        [
+          3331992,
+          43940324
+        ],
+        [
+          3729835,
+          3741068
+        ],
+        [
+          6041064,
+          24974024
+        ],
+        [
+          7254049,
+          21116088
+        ],
+        [
+          7256096,
+          15053050
+        ],
+        [
+          8424754,
+          66540198
+        ],
+        [
+          10617894,
+          43482302
+        ],
+        [
+          12767702,
+          44512286
+        ],
+        [
+          12859942,
+          60950470
+        ],
+        [
+          14736315,
+          40341822
+        ],
+        [
+          15534977,
+          46910565
+        ],
+        [
+          15985837,
+          23422215
+        ],
+        [
+          16923471,
+          63910382
+        ],
+        [
+          19035492,
+          23616682
+        ],
+        [
+          20176673,
+          35475522
+        ],
+        [
+          20210508,
+          64337645
+        ],
+        [
+          29165259,
+          60673572
+        ],
+        [
+          33458979,
+          66652241
+        ],
+        [
+          33978520,
+          33978772
+        ],
+        [
+          37901541,
+          40409188
+        ],
+        [
+          38057743,
+          38061150
+        ],
+        [
+          51294268,
+          61244344
+        ],
+        [
+          52881466,
+          56591644
+        ],
+        [
+          56575274,
+          59293596
+        ]
+      ],
+      "merged_pairs": [
+        [
+          766809,
+          1987572
+        ],
+        [
+          2697438,
+          9492429
+        ],
+        [
+          16923471,
+          63910382
+        ],
+        [
+          20176673,
+          35475522
+        ],
+        [
+          20210508,
+          64337645
+        ],
+        [
+          37901541,
+          40409188
+        ]
+      ]
+    },
+    "all_83": {
+      "total": 83,
+      "retrieved": 37,
+      "same_cluster": 10,
+      "retrieval_recall": 0.4457831325301205,
+      "cluster_recall": 0.12048192771084337,
+      "retrieved_pairs": [
+        [
+          409286,
+          39552135
+        ],
+        [
+          766809,
+          1987572
+        ],
+        [
+          1691117,
+          34905747
+        ],
+        [
+          2697438,
+          9492429
+        ],
+        [
+          3164505,
+          15622121
+        ],
+        [
+          3164505,
+          20928181
+        ],
+        [
+          3331992,
+          4839905
+        ],
+        [
+          3331992,
+          43940324
+        ],
+        [
+          3729835,
+          3741068
+        ],
+        [
+          6041064,
+          24974024
+        ],
+        [
+          7254049,
+          21116088
+        ],
+        [
+          7256096,
+          15053050
+        ],
+        [
+          8424754,
+          66540198
+        ],
+        [
+          10617894,
+          43482302
+        ],
+        [
+          10706920,
+          14093958
+        ],
+        [
+          12767702,
+          44512286
+        ],
+        [
+          12859942,
+          46522608
+        ],
+        [
+          12859942,
+          60950470
+        ],
+        [
+          14736315,
+          40341822
+        ],
+        [
+          15534977,
+          46910565
+        ],
+        [
+          15985837,
+          23422215
+        ],
+        [
+          16923471,
+          63910382
+        ],
+        [
+          19035492,
+          23616682
+        ],
+        [
+          20176673,
+          35475522
+        ],
+        [
+          20210508,
+          64337645
+        ],
+        [
+          29165259,
+          60673572
+        ],
+        [
+          30290880,
+          67005464
+        ],
+        [
+          33458979,
+          66652241
+        ],
+        [
+          33978520,
+          33978772
+        ],
+        [
+          37901541,
+          40409188
+        ],
+        [
+          38057743,
+          38061150
+        ],
+        [
+          39463134,
+          60454729
+        ],
+        [
+          39463134,
+          65664797
+        ],
+        [
+          51294268,
+          61244344
+        ],
+        [
+          51294268,
+          62796751
+        ],
+        [
+          52881466,
+          56591644
+        ],
+        [
+          56575274,
+          59293596
+        ]
+      ],
+      "merged_pairs": [
+        [
+          766809,
+          1987572
+        ],
+        [
+          2697438,
+          9492429
+        ],
+        [
+          3331992,
+          4839905
+        ],
+        [
+          16923471,
+          63910382
+        ],
+        [
+          20176673,
+          35475522
+        ],
+        [
+          20210508,
+          64337645
+        ],
+        [
+          30290880,
+          67005464
+        ],
+        [
+          37901541,
+          40409188
+        ],
+        [
+          39463134,
+          65664797
+        ],
+        [
+          51294268,
+          62796751
+        ]
+      ]
+    }
+  },
+  "pair_population": 81988,
+  "sampling": "Uniform sample without replacement of unordered within-cluster pairs.",
+  "seed": 51206,
+  "sample_size": 30,
+  "sampled_clusters": 30,
+  "review": "One model reviewer used titles and bodies. Similar concrete tasks with the same core solution count as duplicates.",
+  "counts": {
+    "duplicate": 5,
+    "distinct": 25,
+    "uncertain": 0
+  },
+  "false_merge_rate": 0.8333333333333334,
+  "wilson_95": [
+    0.6643564949358398,
+    0.9266345762815145
+  ],
+  "results": [
+    {
+      "sample_id": "T01",
+      "question_ids": [
+        31844115,
+        39675276
+      ],
+      "cluster_id": 6103513,
+      "cluster_size": 12,
+      "titles": [
+        "sqlstate[23000]: integrity constraint violation: 1062 duplicate entry '1827' for key 'primary'",
+        "SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '6-0-0-1-0-63-0' for key '****', query was: INSERT INTO `mg_catalogrule_product`"
+      ],
+      "label": "distinct",
+      "reason": "一题是清理访问日志后整个 Magento 站点报主键重复，另一题只在保存应用了目录价格规则的商品时报价格规则关联表的组合键冲突。"
+    },
+    {
+      "sample_id": "T02",
+      "question_ids": [
+        31384399,
+        35018690
+      ],
+      "cluster_id": 31384399,
+      "cluster_size": 3,
+      "titles": [
+        "mysql query multi table with union and limit",
+        "mySQL UNION and LIMIT with priority for one SELECT"
+      ],
+      "label": "distinct",
+      "reason": "一题要给每条运单取第一条匹配的轨迹，另一题要合并公有和私有记录，按表优先级去重并限制总条数。"
+    },
+    {
+      "sample_id": "T03",
+      "question_ids": [
+        60869809,
+        63731995
+      ],
+      "cluster_id": 28463694,
+      "cluster_size": 12,
+      "titles": [
+        "AWS RDS MySQL performance issues",
+        "How to get more than 1024 characters in a GROUP_CONCAT with AWS RDS"
+      ],
+      "label": "distinct",
+      "reason": "一题排查大量数据库迁移后的整体查询性能，另一题排查 Aurora 上 GROUP_CONCAT 的结果长度上限。"
+    },
+    {
+      "sample_id": "T04",
+      "question_ids": [
+        15480259,
+        22608086
+      ],
+      "cluster_id": 668735,
+      "cluster_size": 4,
+      "titles": [
+        "How to Select MYSQL datetime column to HTML input datetime",
+        "Why does MySql format datetime microseconds as .000000?"
+      ],
+      "label": "distinct",
+      "reason": "一题要把数据库日期转成 HTML 控件可接受的格式，另一题要去掉日期存储或显示时的微秒部分。"
+    },
+    {
+      "sample_id": "T05",
+      "question_ids": [
+        42835073,
+        59696001
+      ],
+      "cluster_id": 7027542,
+      "cluster_size": 13,
+      "titles": [
+        "How to grant privileges on mysql from Dockerfile?",
+        "Grant privileges to an existing user in MySQL"
+      ],
+      "label": "distinct",
+      "reason": "一题要在 Docker 部署时初始化数据库权限，另一题已连上 MySQL，却给特定用户授权时报 1410。"
+    },
+    {
+      "sample_id": "T06",
+      "question_ids": [
+        21620567,
+        27259965
+      ],
+      "cluster_id": 3504156,
+      "cluster_size": 6,
+      "titles": [
+        "How to insert XML content into mysql database using PHP",
+        "How to create XML using PHP and MYSQL with conditional nesting"
+      ],
+      "label": "distinct",
+      "reason": "一题把嵌套 XML 导入数据库，另一题从数据库生成按日期嵌套的 XML。"
+    },
+    {
+      "sample_id": "T07",
+      "question_ids": [
+        19174170,
+        23921573
+      ],
+      "cluster_id": 19174170,
+      "cluster_size": 2,
+      "titles": [
+        "MySQL 5.1 import Excel file from LOAD DATA INFILE",
+        "load infile from txt file doesnt work"
+      ],
+      "label": "distinct",
+      "reason": "一题在 LOAD DATA 语句的分隔符写法处遇到语法错误，另一题的语句已执行到外键约束检查。"
+    },
+    {
+      "sample_id": "T08",
+      "question_ids": [
+        29379744,
+        57347805
+      ],
+      "cluster_id": 29379744,
+      "cluster_size": 3,
+      "titles": [
+        "mySql and PHP syntax.. something simple is missing",
+        "Mysql gives always syntax error even for simple queries"
+      ],
+      "label": "distinct",
+      "reason": "一题是 PHP 拼接复选框的 HTML 值，另一题是在 MySQL 终端执行 SQL 时遇到语法错误。"
+    },
+    {
+      "sample_id": "T09",
+      "question_ids": [
+        57233815,
+        58287166
+      ],
+      "cluster_id": 5682239,
+      "cluster_size": 9,
+      "titles": [
+        "Python can not connect to mysql server",
+        "how can i connect mysql to python"
+      ],
+      "label": "distinct",
+      "reason": "一题调用了连接函数但 TCP 连接被拒绝，另一题把 Python 模块当函数调用，尚未建立连接。"
+    },
+    {
+      "sample_id": "T10",
+      "question_ids": [
+        11515608,
+        11533833
+      ],
+      "cluster_id": 4887258,
+      "cluster_size": 7,
+      "titles": [
+        "most efficient way to write this sql query?",
+        "PHP mySQL table JOIN query - most efficient way?"
+      ],
+      "label": "distinct",
+      "reason": "一题按农场主最近十条记录判断出现次数，另一题是两个表关联后展示配对的活动和指标。"
+    },
+    {
+      "sample_id": "T11",
+      "question_ids": [
+        26507297,
+        67744147
+      ],
+      "cluster_id": 26507297,
+      "cluster_size": 3,
+      "titles": [
+        "How select data from table excluding data from second table Mysql?",
+        "MySQL - Problem Updating table with values from a second table"
+      ],
+      "label": "distinct",
+      "reason": "一题要用另一张表排除已读日志，另一题要用另一张表的字段更新主表。"
+    },
+    {
+      "sample_id": "T12",
+      "question_ids": [
+        26034372,
+        36266143
+      ],
+      "cluster_id": 26034372,
+      "cluster_size": 2,
+      "titles": [
+        "How to get first record and last record in a date",
+        "mysql group by last record and find remark at last record too"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要按组和时间找边界记录，并返回那条记录自己的其他字段。分别是每天的首尾记录和每公司的最新记录。"
+    },
+    {
+      "sample_id": "T13",
+      "question_ids": [
+        18122344,
+        42667161
+      ],
+      "cluster_id": 17104834,
+      "cluster_size": 11,
+      "titles": [
+        "How to put data from MySQL table to Google Chart API?",
+        "PHP MySQL Google chart"
+      ],
+      "label": "distinct",
+      "reason": "一题要把逐日数据汇总成按月、多地点的图表数据，另一题已有日期和多列数据，问题是饼图只读了一列。"
+    },
+    {
+      "sample_id": "T14",
+      "question_ids": [
+        14872641,
+        62270968
+      ],
+      "cluster_id": 2636295,
+      "cluster_size": 7,
+      "titles": [
+        "using java for replacing text in database",
+        "Replacing String Inside Variable Text Value in MySql"
+      ],
+      "label": "distinct",
+      "reason": "一题要在既有文本中替换一段固定编号，另一题要按条件找到制造商并把整个字段改成厂名缩写。"
+    },
+    {
+      "sample_id": "T15",
+      "question_ids": [
+        48654459,
+        52403352
+      ],
+      "cluster_id": 1641967,
+      "cluster_size": 5,
+      "titles": [
+        "MySQL Stored Procedure Loop",
+        "Stored Procedure to Update Records by based on the values of other table in loop"
+      ],
+      "label": "distinct",
+      "reason": "一题需要给每个管理员生成每栋楼的权限组合，另一题在两表记录匹配后按原值和阈值更新字段。"
+    },
+    {
+      "sample_id": "T16",
+      "question_ids": [
+        7169986,
+        54815407
+      ],
+      "cluster_id": 2499603,
+      "cluster_size": 6,
+      "titles": [
+        "PHP Script Timeout",
+        "TIMEOUT in Laravel"
+      ],
+      "label": "distinct",
+      "reason": "一题的超时来自给十万用户逐个统计与更新，另一题是读 Excel 并逐行导入超时。两题的耗时数据处理不同。"
+    },
+    {
+      "sample_id": "T17",
+      "question_ids": [
+        29332163,
+        57574460
+      ],
+      "cluster_id": 9419399,
+      "cluster_size": 3,
+      "titles": [
+        "MySql in Python ValueError",
+        "Python: ValueError when inserting array into Mysql"
+      ],
+      "label": "distinct",
+      "reason": "一题是带 LIKE 的 Python SQL 字符串和绑定占位符发生冲突，另一题是执行多行写入时 NumPy 数组被当作布尔值。"
+    },
+    {
+      "sample_id": "T18",
+      "question_ids": [
+        24714857,
+        29721798
+      ],
+      "cluster_id": 24714857,
+      "cluster_size": 4,
+      "titles": [
+        "Laravel Eloquent and Namespacing Issues",
+        "How to query pivot tables with multiple relationships with Laravel and Eloquent"
+      ],
+      "label": "distinct",
+      "reason": "一题要解决 Laravel 容器里模型命名空间和关联模型的解析问题，另一题要查询带多层关系的会话中间表。"
+    },
+    {
+      "sample_id": "T19",
+      "question_ids": [
+        22194937,
+        24513380
+      ],
+      "cluster_id": 22194937,
+      "cluster_size": 3,
+      "titles": [
+        "Xampp mysql innodb recovery failed after pc crash",
+        "does InnoDB Crash on abnormal shutdown"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在排查异常关机后 InnoDB 文件损坏及崩溃恢复，一个是本地 XAMPP，一个是托管服务器。"
+    },
+    {
+      "sample_id": "T20",
+      "question_ids": [
+        25929301,
+        67646193
+      ],
+      "cluster_id": 15020917,
+      "cluster_size": 3,
+      "titles": [
+        "How to write a single query for multiple data manipulation in mysql?",
+        "How do I write multiple select queries in a single query in MySQL with group by?"
+      ],
+      "label": "distinct",
+      "reason": "一题要从表单向同一表写入多个字段，另一题要同一次查询从多张表返回各自的聚合值。"
+    },
+    {
+      "sample_id": "T21",
+      "question_ids": [
+        19091132,
+        24903814
+      ],
+      "cluster_id": 633762,
+      "cluster_size": 18,
+      "titles": [
+        "Reading special characters from a mysql database",
+        "R- Special Characters are not inserting in mysql"
+      ],
+      "label": "distinct",
+      "reason": "一题的字符已存入数据库，问题出在读到网页时的显示；另一题通过 R 的 ODBC 接口写入时被 MySQL 拒绝。"
+    },
+    {
+      "sample_id": "T22",
+      "question_ids": [
+        44892971,
+        56160870
+      ],
+      "cluster_id": 44892971,
+      "cluster_size": 2,
+      "titles": [
+        "Using Node.js to Send Database Queries to Website",
+        "How to use PHP's PDO objects to send SQL update queries"
+      ],
+      "label": "distinct",
+      "reason": "一题要用 Node 部署网站的数据抓取和定时查询，另一题要修 PHP PDO 里一条批量文本替换更新。"
+    },
+    {
+      "sample_id": "T23",
+      "question_ids": [
+        15731999,
+        54938514
+      ],
+      "cluster_id": 15731999,
+      "cluster_size": 3,
+      "titles": [
+        "Mysql join with counting results in another table",
+        "counting the results in codeigniter"
+      ],
+      "label": "distinct",
+      "reason": "一题要筛出存在满足状态条件的数字的区段，另一题要逐活动统计报名人数。"
+    },
+    {
+      "sample_id": "T24",
+      "question_ids": [
+        11556260,
+        52992417
+      ],
+      "cluster_id": 11556260,
+      "cluster_size": 3,
+      "titles": [
+        "MySQL, glue table counts",
+        "Problem with reading bit data type from MySQL and transformation into Redshift with AWS Glue"
+      ],
+      "label": "distinct",
+      "reason": "一题的 glue table 是多对多关系表，另一题的 AWS Glue 是数据处理工具，实际问题是 BIT 字段类型转换。"
+    },
+    {
+      "sample_id": "T25",
+      "question_ids": [
+        24714278,
+        32814455
+      ],
+      "cluster_id": 3331992,
+      "cluster_size": 11,
+      "titles": [
+        "How to delete data from multiple tables in mysql database?",
+        "MySQL Delete from multiple tables in one query"
+      ],
+      "label": "duplicate",
+      "reason": "两题都要在 MySQL 里根据关联关系，从多个表删除记录，核心是设置多表 DELETE 的目标表和 JOIN 条件。"
+    },
+    {
+      "sample_id": "T26",
+      "question_ids": [
+        18774443,
+        47741983
+      ],
+      "cluster_id": 5220070,
+      "cluster_size": 12,
+      "titles": [
+        "PHP + MySQL SQL Syntax error",
+        "syntax error in my SQL queries"
+      ],
+      "label": "distinct",
+      "reason": "一题的 PHP 更新语句把文本直接拼进 SQL，另一题是建表语句中的列类型和外键声明。"
+    },
+    {
+      "sample_id": "T27",
+      "question_ids": [
+        9266786,
+        24113124
+      ],
+      "cluster_id": 7940604,
+      "cluster_size": 8,
+      "titles": [
+        "reset root mysql on windows",
+        "Trying to reset forgotten MySql Root Password"
+      ],
+      "label": "duplicate",
+      "reason": "两题都在 Windows 上使用 MySQL 的初始化文件重置 root 密码，卡在调用程序及启动参数的写法。"
+    },
+    {
+      "sample_id": "T28",
+      "question_ids": [
+        34013655,
+        58093371
+      ],
+      "cluster_id": 17098968,
+      "cluster_size": 6,
+      "titles": [
+        "How to export HDFS data into mysql?",
+        "Sqoop Import error while loading data from MySQL to HDFS"
+      ],
+      "label": "distinct",
+      "reason": "两题用 Sqoop 的数据传输方向相反，并且一题是导出任务的类依赖错误，另一题是导入时的数据库连接错误。"
+    },
+    {
+      "sample_id": "T29",
+      "question_ids": [
+        23180245,
+        41877672
+      ],
+      "cluster_id": 23180245,
+      "cluster_size": 2,
+      "titles": [
+        "How can I insert a record from a form script into a mysql database?",
+        "How do you dynamically insert parameters into a mySQL database with php?"
+      ],
+      "label": "distinct",
+      "reason": "一题要修复固定列的 PHP 表单 INSERT 语法，另一题要设计能存可变数量参数的数据结构。"
+    },
+    {
+      "sample_id": "T30",
+      "question_ids": [
+        32623133,
+        56518544
+      ],
+      "cluster_id": 6218569,
+      "cluster_size": 32,
+      "titles": [
+        "Cannot add or update a child row: a foreign key constraint fails on a Django generated MySQL table",
+        "Cannot add or update a child row but foreign key exists"
+      ],
+      "label": "duplicate",
+      "reason": "两题都是以为父记录存在却仍触发 MySQL 外键约束，需要把实际写入的外键值与报错所指的父键对照起来。"
+    }
+  ]
+}

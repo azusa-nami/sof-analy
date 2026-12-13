@@ -1,0 +1,148 @@
+{
+  "method": "bm25",
+  "status": "trial",
+  "questions": 50000,
+  "manifest_sha256": "544071e96b2b27b3aed189573f6aefdf686f6bb3e783cc825be3b25373fcfab9",
+  "seconds": {
+    "load": 2.1236657800000103,
+    "index": 14.709803257999738,
+    "retrieve": 19.922547308000503,
+    "rerank": 21.5921048780001,
+    "clustering": 27.337577192000026,
+    "total": 86.39967243700085
+  },
+  "evaluation": {
+    "original_bm25": {
+      "positives": 45,
+      "candidates_found": 41,
+      "candidate_recall": 0.9111111111111111,
+      "recall_at_10": {
+        "queries": 21,
+        "mean_recall": 0.30158730158730157
+      },
+      "directed_candidates": 4999598
+    },
+    "reranked_bm25": {
+      "positives": 45,
+      "candidates_found": 41,
+      "candidate_recall": 0.9111111111111111,
+      "recall_at_10": {
+        "queries": 21,
+        "mean_recall": 0.6
+      },
+      "directed_candidates": 4999598
+    },
+    "direct_pairs": {
+      "threshold": 0.17479895055294037,
+      "development": {
+        "tp": 20,
+        "fp": 1,
+        "fn": 25,
+        "tn": 54,
+        "precision": 0.9523809523809523,
+        "recall": 0.4444444444444444,
+        "f1": 0.6060606060606061
+      },
+      "test": {
+        "tp": 40,
+        "fp": 10,
+        "fn": 5,
+        "tn": 45,
+        "precision": 0.8,
+        "recall": 0.8888888888888888,
+        "f1": 0.8421052631578947
+      }
+    }
+  },
+  "pruning": {
+    "candidate_blocks": 19527293,
+    "scored_blocks": 18637785,
+    "candidate_postings": 2620297117,
+    "scored_postings": 2546745923
+  },
+  "clustering": {
+    "threshold": 0.14552845060825348,
+    "threshold_source": "development",
+    "scorer_backend": "numba",
+    "direct_pairs": {
+      "tp": 40,
+      "fp": 10,
+      "fn": 5,
+      "tn": 45,
+      "precision": 0.8,
+      "recall": 0.8888888888888888,
+      "f1": 0.8421052631578947
+    },
+    "complete_link": {
+      "total": 18125,
+      "multi_member": 14348,
+      "largest": 37,
+      "test": {
+        "tp": 24,
+        "fp": 1,
+        "fn": 21,
+        "tn": 54,
+        "precision": 0.96,
+        "recall": 0.5333333333333333,
+        "f1": 0.6857142857142857
+      },
+      "candidate_edges": 4381640,
+      "eligible_edges": 1022015,
+      "merges": 31875,
+      "extra_pairs_scored": 25000,
+      "rejected_merges": 202667,
+      "budget_deferred_merges": 440353
+    },
+    "connected_components": {
+      "total": 217,
+      "multi_member": 3,
+      "largest": 49782,
+      "test": {
+        "tp": 45,
+        "fp": 55,
+        "fn": 0,
+        "tn": 0,
+        "precision": 0.45,
+        "recall": 1.0,
+        "f1": 0.6206896551724138
+      }
+    }
+  },
+  "table_root": "run-jn8vkqw4",
+  "community": {
+    "original_bm25": {
+      "positives": 27,
+      "candidates_found": 14,
+      "candidate_recall": 0.5185185185185185,
+      "recall_at_10": {
+        "queries": 50,
+        "mean_recall": 0.16399999999999998
+      },
+      "directed_candidates": 4999598
+    },
+    "lexical_reranking": {
+      "positives": 27,
+      "candidates_found": 14,
+      "candidate_recall": 0.5185185185185185,
+      "recall_at_10": {
+        "queries": 50,
+        "mean_recall": 0.18
+      },
+      "directed_candidates": 4999598
+    },
+    "complete_link": {
+      "total": 18125,
+      "multi_member": 14348,
+      "largest": 37,
+      "test": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 24,
+        "tn": 0,
+        "precision": 1.0,
+        "recall": 0.1111111111111111,
+        "f1": 0.2
+      }
+    }
+  }
+}
